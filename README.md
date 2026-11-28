@@ -11,7 +11,7 @@ robots.txt, sitemap.xml
 assets/css/style.css
 assets/js/main.js   book filters + "Coming soon" buttons (the site still works without it)
 assets/fonts/       Fraunces + Source Sans 3, self-hosted (SIL Open Font License)
-assets/img/covers/  the 12 front covers (640 px WebP)
+assets/img/covers/  the 16 front covers (640 px WebP)
 assets/img/prints/  the 15 Etsy printable wall art thumbnails (720 x 540 px WebP)
 assets/img/         favicon, app icon, logo, social-share image
 ```
@@ -40,6 +40,10 @@ assets/img/         favicon, app icon, logo, social-share image
 | Kite Trail Christmas (live) | `kite-trail-christmas` |
 | Kite Trail Mazes Jr. (live) | `kite-trail-mazes-jr` |
 | Caregiver Daily Log Book (live) | `caregiver-daily-log-book` |
+| Porch Light Christmas Logic Puzzles (live) | `porch-light-christmas-logic-puzzles` |
+| The Countdown Chronicle (live) | `the-countdown-chronicle` |
+| The Midnight Countdown (live) | `the-midnight-countdown` |
+| Kite Trail Would You Rather? Christmas Edition (live) | `kite-trail-would-you-rather-christmas` |
 
 Each book also has its own shareable link, for example `https://kitefernpress.com/#maze-quest`.
 
@@ -159,8 +163,26 @@ Then open http://localhost:8000.
 
 ## Adding a new book later
 
-1. Save a 640 px wide cover as `.webp` in `assets/img/covers/`.
-2. In `index.html`, copy an existing `<article class="book">…</article>` block, then change the `id`, the image and the text.
-3. Set `data-collection` to one of `puzzles`, `journals`, `kids` or `care`.
-4. Update the numbers on the filter buttons (the `<span class="count">` values).
-5. Update `<lastmod>` in `sitemap.xml`, then commit and push.
+When a new Kitefern Press book goes live on Amazon, add it with the script (it needs Python 3 and Pillow):
+
+1. Copy one of the files in `tools/books/` to `tools/books/<book-id>.json` and fill it in from the book's
+   listing kit: ASIN, title, subtitle, collection (`puzzles`, `journals`, `kids` or `care`), a short
+   description in fresh words, three bullet points, page count and trim size. `after` is the id of the card
+   it should sit after.
+2. Run it with the book's front cover:
+
+   ```bash
+   python3 tools/add_book.py tools/books/<book-id>.json --cover "path/to/front cover.jpg"
+   ```
+
+   It saves a 640 px WebP cover, adds the card with the affiliate link
+   `https://www.amazon.com/dp/ASIN?tag=kitefernpress-20`, and updates the filter counts, the
+   "N paperbacks" line, `sitemap.xml` and the book table above.
+3. Preview it (see above), then commit on a branch and open a pull request.
+
+The script refuses books that are already on the page, and books whose author isn't Kitefern Press:
+the couples game books by Prasanna Mainali stay off this site.
+
+To do it by hand instead: save a 640 px wide cover as `.webp` in `assets/img/covers/`, copy an existing
+`<article class="book">…</article>` block, change the `id`, image, text and `data-collection`, update the
+`<span class="count">` numbers and the "N paperbacks" line, and update `<lastmod>` in `sitemap.xml`.
