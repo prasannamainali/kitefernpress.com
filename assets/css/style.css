@@ -402,3 +402,33 @@ p { margin: 0; }
 .notfound img { width: 96px; margin: 0 auto 20px; }
 .notfound h1 { font-size: clamp(2.2rem, 5vw, 3.2rem); margin-bottom: 12px; }
 .notfound p { color: var(--ink-2); margin-bottom: 28px; }
+
+/* ---------- Free puzzles page (/puzzles/) ---------- */
+.puzzles h1 { font-size: clamp(2.2rem, 4.4vw, 3.4rem); margin: 14px 0 14px; }
+.puzzles h1 em { color: var(--fern); }
+.puzzle-next { margin-top: 12px; font-weight: 700; color: var(--fern); }
+.puzzle-list { display: grid; gap: 28px; }
+.puzzle { display: grid; grid-template-columns: minmax(0, 360px) 1fr; gap: clamp(20px, 4vw, 44px); align-items: start; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: clamp(18px, 3vw, 28px); box-shadow: var(--shadow-sm); }
+.puzzle[hidden] { display: none; }
+.puzzle-img img { border-radius: 12px; border: 1px solid var(--line); }
+.puzzle-body { display: grid; gap: 14px; }
+.puzzle-date { font-size: .8125rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--kite); }
+.puzzle-body h2 { font-size: clamp(1.6rem, 2.6vw, 2.1rem); }
+.puzzle-body > p { color: var(--ink-2); }
+.puzzle-body ol, .puzzle-body ul { margin: 0; padding-left: 22px; display: grid; gap: 4px; }
+.answer { border: 2px solid var(--fern); border-radius: 12px; background: var(--fern-tint); }
+.answer summary { cursor: pointer; padding: 12px 18px; font-weight: 700; color: var(--fern); list-style-position: inside; }
+.answer[open] summary { border-bottom: 1px solid #c9dccf; }
+.answer > *:not(summary) { margin: 14px 18px; }
+.answer img { border-radius: 10px; max-width: 420px; width: calc(100% - 36px); }
+.sudoku-answer { border-collapse: collapse; font-family: var(--sans); font-weight: 700; font-size: 1.375rem; background: #fff; border: 3px solid var(--ink); }
+.sudoku-answer td { width: 44px; height: 44px; text-align: center; border: 1px solid var(--ink-3); }
+.sudoku-answer tr:nth-child(2n) td { border-bottom: 3px solid var(--ink); }
+.sudoku-answer td:nth-child(3) { border-right: 3px solid var(--ink); }
+.puzzle-book { font-size: 1rem; }
+.puzzle-cta { margin-top: 40px; display: grid; justify-items: center; gap: 14px; text-align: center; color: var(--ink-2); }
+@media (max-width: 760px) {
+  .puzzle { grid-template-columns: 1fr; }
+  .puzzle-img { max-width: 420px; }
+  .sudoku-answer td { width: 38px; height: 38px; }
+}
