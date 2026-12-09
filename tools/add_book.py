@@ -106,7 +106,6 @@ def card(b, height):
               <p class="book-meta">Paperback · {b['pages']} pages · {esc(b['trim'])}</p>
               <a class="buy" href="https://www.amazon.com/dp/{b['asin']}?tag={AFFILIATE_TAG}" target="_blank" rel="sponsored noopener">
                 {ARROW}
-                <span class="when-soon">Coming soon to Amazon</span>
               </a>
             </div>
           </article>

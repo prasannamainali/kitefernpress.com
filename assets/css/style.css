@@ -280,13 +280,13 @@ p { margin: 0; }
 }
 .buy:hover { background: var(--fern-600); color: #fff; }
 .buy svg { width: 18px; height: 18px; }
-.buy .when-soon { display: none; }
 .buy:not([href^="http"]) {
   background: transparent; color: var(--ink-3); border: 2px dashed var(--line);
   pointer-events: none; cursor: default;
 }
 .buy:not([href^="http"]) .when-live, .buy:not([href^="http"]) svg { display: none; }
-.buy:not([href^="http"]) .when-soon { display: inline; }
+/* A card with no Amazon link yet labels itself; live cards never contain this text. */
+.buy:not([href^="http"])::after { content: "Coming soon to Amazon"; }
 
 
 /* ---------- Printable wall art (Etsy) ---------- */
