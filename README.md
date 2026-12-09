@@ -11,7 +11,7 @@ robots.txt, sitemap.xml
 assets/css/style.css
 assets/js/main.js   book filters + "Coming soon" buttons (the site still works without it)
 assets/fonts/       Fraunces + Source Sans 3, self-hosted (SIL Open Font License)
-assets/img/covers/  the 16 front covers (640 px WebP)
+assets/img/covers/  the 17 front covers (640 px WebP)
 assets/img/prints/  the 32 Etsy print and gift thumbnails (720 x 540 px WebP)
 assets/img/         favicon, app icon, logo, social-share image
 ```
@@ -44,6 +44,7 @@ assets/img/         favicon, app icon, logo, social-share image
 | The Countdown Chronicle (live) | `the-countdown-chronicle` |
 | The Midnight Countdown (live) | `the-midnight-countdown` |
 | Kite Trail Would You Rather? Christmas Edition (live) | `kite-trail-would-you-rather-christmas` |
+| Kite Trail Escape Rooms (live) | `kite-trail-escape-rooms` |
 
 Each book also has its own shareable link, for example `https://kitefernpress.com/#maze-quest`.
 
