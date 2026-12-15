@@ -5,6 +5,12 @@ Run it from the repo root after a book goes live on Amazon:
 
     python3 tools/add_book.py tools/books/the-midnight-countdown.json --cover path/to/front-cover.jpg
 
+Before the Amazon page is live, leave "asin" empty ("") to add the card as
+"Coming soon": the buy button stays a grey "Coming soon to Amazon" label and
+the card sits after the books you can buy. Once the book is live, put the ASIN
+in the JSON and run the script again with --skip-cover: it fills in the
+affiliate link and switches the badge to "Now on Amazon".
+
 What it does:
   1. Saves the cover as a 640 px wide WebP in assets/img/covers/<id>.webp (needs Pillow).
   2. Adds an <article class="book"> card to index.html, after the book named in "after"
@@ -13,8 +19,9 @@ What it does:
   3. Updates the filter counts, the "N paperbacks" line, sitemap.xml <lastmod>
      and the book table in README.md.
 
-It refuses to add a book that is already on the page, a book with no ASIN,
-or a book whose author isn't Kitefern Press (the couples books by Prasanna
+It refuses to add a book that is already on the page (unless it is only
+filling in the link of a "Coming soon" card), or a book whose author isn't
+Kitefern Press (the couples books by Prasanna
 Mainali stay off this site).
 
 The JSON file looks like this (see tools/books/ for real examples):
@@ -86,14 +93,22 @@ def save_cover(src, book_id):
     return out.size[1]
 
 
+def buy_href(b):
+    return f"https://www.amazon.com/dp/{b['asin']}?tag={AFFILIATE_TAG}" if b["asin"] else ""
+
+
+def badge(b):
+    return '<span class="badge new">Now on Amazon</span>' if b["asin"] else '<span class="badge">Coming soon</span>'
+
+
 def card(b, height):
     points = "\n".join(f"                <li>{esc(p)}</li>" for p in b["points"])
     note = f'\n              <p class="book-note">{esc(b["note"])}</p>' if b.get("note") else ""
     return f"""
-          <!-- ===== {esc(b['title'])} (ASIN {b['asin']}; added {datetime.date.today():%b %Y}) ===== -->
+          <!-- ===== {esc(b['title'])} (ASIN {b['asin'] or 'not yet known'}; added {datetime.date.today():%b %Y}) ===== -->
           <article class="book" id="{b['id']}" data-collection="{b['collection']}">
             <div class="book-cover">
-              <span class="badge new">Now on Amazon</span>
+              {badge(b)}
               <img src="assets/img/covers/{b['id']}.webp" alt="{esc(b['alt'])}" width="640" height="{height}" loading="lazy" decoding="async">
             </div>
             <div class="book-body">
@@ -104,7 +119,7 @@ def card(b, height):
 {points}
               </ul>{note}
               <p class="book-meta">Paperback · {b['pages']} pages · {esc(b['trim'])}</p>
-              <a class="buy" href="https://www.amazon.com/dp/{b['asin']}?tag={AFFILIATE_TAG}" target="_blank" rel="sponsored noopener">
+              <a class="buy" href="{buy_href(b)}" target="_blank" rel="sponsored noopener">
                 {ARROW}
               </a>
             </div>
@@ -138,6 +153,28 @@ def update_counts(page):
     return page, total
 
 
+def go_live(page, b):
+    """Fill in the Amazon link of a card that was added as "Coming soon"."""
+    start = page.index(f'id="{b["id"]}"')
+    end = page.index("</article>", start)
+    block = page[start:end]
+    if 'class="buy" href=""' not in block:
+        fail(f'{b["title"]} is already on the site with a link')
+    new = block.replace('class="buy" href=""', f'class="buy" href="{buy_href(b)}"', 1)
+    new = new.replace('<span class="badge">Coming soon</span>', badge(b), 1)
+    page = page[:start] + new + page[end:]
+    page = re.sub(rf"(<!-- ===== [^\n]*\(ASIN )not yet known(; added [^)]*\) ===== -->\n\s*<article class=\"book\" id=\"{b['id']}\")",
+                  rf"\g<1>{b['asin']}\g<2>", page)
+    INDEX.write_text(page)
+
+    today = datetime.date.today().isoformat()
+    SITEMAP.write_text(re.sub(r"<lastmod>[^<]*</lastmod>", f"<lastmod>{today}</lastmod>",
+                              SITEMAP.read_text(), count=1))
+    README.write_text(README.read_text().replace(f"| {b['title']} (coming soon) |", f"| {b['title']} (live) |"))
+    print(f'{b["title"]} is now live on the site ({b["asin"]}).')
+    print(f'Link: {buy_href(b)}')
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("book", help="path to the book's JSON file")
@@ -147,13 +184,15 @@ def main():
     a = ap.parse_args()
 
     b = json.loads(Path(a.book).read_text())
-    for k in ("id", "asin", "author", "collection", "kicker", "title", "subtitle", "alt",
+    b.setdefault("asin", "")
+    b["asin"] = b["asin"].strip()
+    for k in ("id", "author", "collection", "kicker", "title", "subtitle", "alt",
               "description", "points", "pages", "trim"):
         if not b.get(k):
             fail(f'"{k}" is missing from {a.book}')
     if b["author"].strip() != SITE_AUTHOR:
         fail(f'author is "{b["author"]}", and only {SITE_AUTHOR} books go on this site')
-    if not re.fullmatch(r"[A-Z0-9]{10}", b["asin"]):
+    if b["asin"] and not re.fullmatch(r"[A-Z0-9]{10}", b["asin"]):
         fail(f'"{b["asin"]}" does not look like an ASIN')
     if b["collection"] not in COLLECTIONS:
         fail(f'collection must be one of {", ".join(COLLECTIONS)}')
@@ -161,8 +200,13 @@ def main():
         fail("id must be lowercase letters, digits and hyphens")
 
     page = INDEX.read_text()
-    if f'id="{b["id"]}"' in page or f'/dp/{b["asin"]}' in page:
+    if b["asin"] and f'/dp/{b["asin"]}' in page:
         fail(f'{b["title"]} is already on the site')
+    if f'id="{b["id"]}"' in page:
+        if not b["asin"]:
+            fail(f'{b["title"]} is already on the site as "Coming soon"')
+        go_live(page, b)
+        return
 
     if a.skip_cover:
         from PIL import Image  # only to read the height
@@ -181,7 +225,7 @@ def main():
                               SITEMAP.read_text(), count=1))
 
     readme = README.read_text()
-    row = f"| {b['title']} (live) | `{b['id']}` |"
+    row = f"| {b['title']} ({'live' if b['asin'] else 'coming soon'}) | `{b['id']}` |"
     anchor = "\nEach book also has its own shareable link"
     if row not in readme and anchor in readme:
         table_end = readme.index(anchor)
@@ -189,8 +233,8 @@ def main():
     readme = re.sub(r"the \d+ front covers", f"the {total} front covers", readme)
     README.write_text(readme)
 
-    print(f'Added {b["title"]} ({b["asin"]}). The site now lists {total} books.')
-    print(f'Link: https://www.amazon.com/dp/{b["asin"]}?tag={AFFILIATE_TAG}')
+    print(f'Added {b["title"]} ({b["asin"] or "coming soon"}). The site now lists {total} books.')
+    print(f'Link: {buy_href(b) or "none yet; add the ASIN and run again with --skip-cover"}')
 
 
 if __name__ == "__main__":
