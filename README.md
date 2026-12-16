@@ -45,7 +45,7 @@ assets/img/         favicon, app icon, logo, social-share image
 | The Midnight Countdown (live) | `the-midnight-countdown` |
 | Kite Trail Would You Rather? Christmas Edition (live) | `kite-trail-would-you-rather-christmas` |
 | Kite Trail Escape Rooms (live) | `kite-trail-escape-rooms` |
-| Pocket Case Files (coming soon) | `pocket-case-files` |
+| Pocket Case Files (live) | `pocket-case-files` |
 
 Each book also has its own shareable link, for example `https://kitefernpress.com/#maze-quest`.
 
