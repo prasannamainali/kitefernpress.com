@@ -45,7 +45,7 @@ assets/img/         favicon, app icon, logo, social-share image
 | The Midnight Countdown (live) | `the-midnight-countdown` |
 | Kite Trail Would You Rather? Christmas Edition (live) | `kite-trail-would-you-rather-christmas` |
 | Kite Trail Escape Rooms (live) | `kite-trail-escape-rooms` |
-| Kite Trail Easter Egg Hunt (coming soon) | `kite-trail-easter-egg-hunt` |
+| Kite Trail Easter Egg Hunt (live) | `kite-trail-easter-egg-hunt` |
 
 Each book also has its own shareable link, for example `https://kitefernpress.com/#maze-quest`.
 
