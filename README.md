@@ -196,12 +196,10 @@ To do it by hand instead: save a 640 px wide cover as `.webp` in `assets/img/cov
 
 ## See how many people visit (Cloudflare Web Analytics, free)
 
-Every page (`index.html`, `puzzles/index.html`, `404.html`) loads Cloudflare's small Web Analytics script just before `</body>`. It sets no cookies and doesn't follow visitors to other sites. It only counts a visit when a real browser loads the page, so search engine crawlers and most bots don't show up. Visitors with some ad blockers (Brave, uBlock and the like) aren't counted.
+Visitor counts come from Cloudflare Web Analytics. Because the Cloudflare proxy (orange cloud) is on for kitefernpress.com, Cloudflare adds its small analytics script to every page by itself, so there's nothing to add to the HTML. Don't paste the snippet into the pages too, or every visit gets counted twice.
 
-Set it up once:
-1. **Cloudflare dashboard → Web Analytics → Add a site.** Enter `kitefernpress.com` and select **Done**.
-2. Open **Manage site** and copy the token from the snippet (the value after `"token":`).
-3. In all three pages, replace `PASTE_CLOUDFLARE_TOKEN_HERE` with that token. Commit and push.
+It sets no cookies and doesn't follow visitors to other sites. It only counts a visit when a real browser loads the page, so search engine crawlers and most bots don't show up. Visitors with some ad blockers (Brave, uBlock and the like) aren't counted, and the "lite" setting leaves out visitors from the EU.
 
-To check visitors, open the Cloudflare dashboard (it works in a phone browser too) and go to **Web Analytics → kitefernpress.com**. It shows visits, page views, top pages, where visitors came from and their countries. Numbers can take a few minutes to appear.
+To check visitors, open the Cloudflare dashboard (it works in a phone browser too) and go to **Web Analytics → kitefernpress.com**. It shows visits, page views, top pages, where visitors came from and their countries.
 
+If you ever turn the proxy off (grey cloud), the automatic script stops. Then copy the snippet from **Web Analytics → kitefernpress.com → Manage site** and paste it just before `</body>` in `index.html`, `puzzles/index.html` and `404.html`.
