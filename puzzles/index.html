@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Free Holiday Puzzles &amp; Answers | Kitefern Press</title>
-  <meta name="description" content="Free mini puzzles from Kitefern Press: a large print word search, a cozy whodunit, spot the difference, a 6 by 6 sudoku and a kids' maze, each with its answer.">
+  <title>Free Puzzles to Play Online &amp; Answers | Kitefern Press</title>
+  <meta name="description" content="Play free puzzles online from Kitefern Press: large print word searches, mini sudoku, two-minute whodunits, a logic grid, kids' mazes and an escape room, plus picture puzzles with answers.">
   <link rel="canonical" href="https://kitefernpress.com/puzzles/">
   <meta name="theme-color" content="#faf6ee">
 
@@ -14,8 +14,8 @@
 
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Kitefern Press">
-  <meta property="og:title" content="Free holiday puzzles and answers | Kitefern Press">
-  <meta property="og:description" content="Solve the puzzle, then check your answer here.">
+  <meta property="og:title" content="Free puzzles to play online | Kitefern Press">
+  <meta property="og:description" content="Word searches, sudoku, whodunits, mazes and more. Play right here, no sign-up.">
   <meta property="og:url" content="https://kitefernpress.com/puzzles/">
   <meta property="og:image" content="https://kitefernpress.com/assets/img/og-image.jpg">
   <meta name="twitter:card" content="summary_large_image">
@@ -48,7 +48,170 @@
       <div class="wrap">
         <div class="section-head">
           <span class="eyebrow">Free puzzles</span>
-          <h1 id="puzzles-title">Solve it, then <em>check your answer.</em></h1>
+          <h1 id="puzzles-title">Play a puzzle, then <em>check your answer.</em></h1>
+          <p>Play a free puzzle right here on your phone or computer, with no sign-up. Further down are the mini puzzles we share on Instagram and Pinterest, each with its answer.</p>
+        </div>
+
+        <!-- ===== Play right here (needs JavaScript; see /assets/js/games.js) ===== -->
+        <section class="play" id="play" aria-labelledby="play-title">
+          <h2 id="play-title">Play right here</h2>
+          <noscript><p class="play-noscript">These puzzles need JavaScript. Turn it on to play, or try the picture puzzles below.</p></noscript>
+          <div class="play-area" id="play-area" hidden>
+            <div class="game-picker" role="group" aria-label="Pick a puzzle">
+              <button type="button" class="chip" data-game="word-search" aria-pressed="true">Word search</button>
+              <button type="button" class="chip" data-game="sudoku" aria-pressed="false">Sudoku</button>
+              <button type="button" class="chip" data-game="whodunit" aria-pressed="false">Two-minute whodunit</button>
+              <button type="button" class="chip" data-game="logic-grid" aria-pressed="false">Logic grid</button>
+              <button type="button" class="chip" data-game="maze" aria-pressed="false">Kids' maze</button>
+              <button type="button" class="chip" data-game="escape-room" aria-pressed="false">Escape room</button>
+            </div>
+
+            <!-- Word search -->
+            <article class="game" id="play-word-search" data-game="word-search" aria-labelledby="ws-title">
+              <div class="game-head">
+                <span class="puzzle-date">Large print</span>
+                <h3 id="ws-title">Word search</h3>
+                <p>Tap the first letter of a word, then its last letter. Or drag across it. Words run across, down or on a slant.</p>
+                <div class="game-options" role="group" aria-label="Pick a theme">
+                  <button type="button" class="chip chip-sm" data-ws-theme="remember" aria-pressed="true">Remember when</button>
+                  <button type="button" class="chip chip-sm" data-ws-theme="valentine" aria-pressed="false">Valentine's</button>
+                  <button type="button" class="chip chip-sm" data-ws-theme="winter" aria-pressed="false">Cozy winter</button>
+                </div>
+              </div>
+              <div class="ws-layout">
+                <div class="ws-grid" id="ws-grid" role="grid" aria-label="Letter grid"></div>
+                <div>
+                  <ul class="ws-words" id="ws-words" aria-label="Words to find"></ul>
+                  <p class="game-status" id="ws-status" aria-live="polite"></p>
+                </div>
+              </div>
+              <p class="puzzle-book" id="ws-book"></p>
+            </article>
+
+            <!-- Sudoku -->
+            <article class="game" id="play-sudoku" data-game="sudoku" aria-labelledby="sd-title" hidden>
+              <div class="game-head">
+                <span class="puzzle-date">Large print</span>
+                <h3 id="sd-title">Mini 6 × 6 sudoku</h3>
+                <p>Fill every row, column and box of six with the numbers 1 to 6, once each. Each puzzle has one solution, and you never need to guess.</p>
+                <div class="game-options" role="group" aria-label="Pick a level">
+                  <button type="button" class="chip chip-sm" data-sd-level="0" aria-pressed="true">Easy</button>
+                  <button type="button" class="chip chip-sm" data-sd-level="1" aria-pressed="false">Medium</button>
+                  <button type="button" class="chip chip-sm" data-sd-level="2" aria-pressed="false">Harder</button>
+                </div>
+              </div>
+              <div class="sd-board" id="sd-board"></div>
+              <div class="game-actions">
+                <button type="button" class="btn btn-primary" id="sd-check">Check my answers</button>
+                <button type="button" class="btn btn-ghost" id="sd-clear">Start over</button>
+              </div>
+              <p class="game-status" id="sd-status" aria-live="polite"></p>
+              <p class="puzzle-book">Want the full-size kind? <a href="/#porch-light-sudoku">Porch Light Sudoku</a> has 200 large print puzzles, from easy to hard, two to a page.</p>
+            </article>
+
+            <!-- Two-minute whodunit -->
+            <article class="game" id="play-whodunit" data-game="whodunit" aria-labelledby="wd-title" hidden>
+              <div class="game-head">
+                <span class="puzzle-date">Cozy whodunit · <span id="wd-count">Case 1 of 3</span></span>
+                <h3 id="wd-title">Two-minute whodunit</h3>
+                <p>Read the case and the three statements. One of them doesn't fit the facts. Who is it?</p>
+              </div>
+              <div class="wd-case" id="wd-case"></div>
+              <div class="wd-suspects" id="wd-suspects" role="group" aria-label="Pick who did it"></div>
+              <p class="game-status" id="wd-status" aria-live="polite"></p>
+              <div class="game-actions"><button type="button" class="btn btn-ghost" id="wd-next" hidden>Next case</button></div>
+              <p class="puzzle-book">Like a quick mystery? <a href="/#pocket-case-files">Pocket Case Files</a> has 30 two-minute whodunits, and <a href="/#porch-light-cozy-case-files">Porch Light Cozy Case Files</a> has 60 cozy seaside mysteries in large print.</p>
+            </article>
+
+            <!-- Logic grid -->
+            <article class="game" id="play-logic-grid" data-game="logic-grid" aria-labelledby="lg-title" hidden>
+              <div class="game-head">
+                <span class="puzzle-date">Logic puzzle</span>
+                <h3 id="lg-title">The lost and found box</h3>
+                <p>After the winter fair, four neighbors each left one thing behind at the town hall: a scarf, mittens, an umbrella or a library book. Use the clues to match each person to their item. Tap a square once for ✗ (no), twice for ✓ (yes) and a third time to clear it.</p>
+              </div>
+              <ol class="clues" id="lg-clues">
+                <li>Rosa left neither the umbrella nor the mittens.</li>
+                <li>The scarf belongs to one of the two men, Otto or Gus.</li>
+                <li>Mabel's item isn't something you wear.</li>
+                <li>Otto didn't leave the mittens.</li>
+              </ol>
+              <div class="lg-wrap"><table class="lg-grid" id="lg-grid"></table></div>
+              <div class="game-actions">
+                <button type="button" class="btn btn-primary" id="lg-check">Check my grid</button>
+                <button type="button" class="btn btn-ghost" id="lg-clear">Start over</button>
+              </div>
+              <p class="game-status" id="lg-status" aria-live="polite"></p>
+              <details class="answer">
+                <summary>Show the answer</summary>
+                <p>Clues 1 and 2 leave Rosa only the library book. Mabel isn't a man, so she can't have the scarf, and clue 3 rules out the mittens, so <strong>Mabel left the umbrella</strong> and <strong>Rosa left the library book</strong>. Clue 4 gives <strong>Otto the scarf</strong>, which leaves <strong>Gus the mittens</strong>.</p>
+              </details>
+              <p class="puzzle-book">Enjoy filling in the grid? <a href="/#porch-light-christmas-logic-puzzles">Porch Light Christmas Logic Puzzles</a> has 45 cozy holiday whodunits in large print, with a hint for every puzzle.</p>
+            </article>
+
+            <!-- Maze -->
+            <article class="game" id="play-maze" data-game="maze" aria-labelledby="mz-title" hidden>
+              <div class="game-head">
+                <span class="puzzle-date">For kids</span>
+                <h3 id="mz-title">Kite to the fern maze</h3>
+                <p>Help the orange kite find its way to the green fern. Use the arrow buttons, the arrow keys or swipe on the maze. Every maze is new.</p>
+                <div class="game-options" role="group" aria-label="Pick a size">
+                  <button type="button" class="chip chip-sm" data-mz-size="7" aria-pressed="true">Ages 4 to 6</button>
+                  <button type="button" class="chip chip-sm" data-mz-size="11" aria-pressed="false">Ages 6 to 10</button>
+                  <button type="button" class="chip chip-sm" data-mz-size="16" aria-pressed="false">Tricky</button>
+                </div>
+              </div>
+              <div class="mz-layout">
+                <canvas class="mz-canvas" id="mz-canvas" width="480" height="480" tabindex="0" aria-label="Maze. Use the arrow keys to move the kite to the fern."></canvas>
+                <div class="mz-pad" role="group" aria-label="Move the kite">
+                  <button type="button" class="mz-btn mz-up" data-mz-move="up" aria-label="Up">▲</button>
+                  <button type="button" class="mz-btn mz-left" data-mz-move="left" aria-label="Left">◀</button>
+                  <button type="button" class="mz-btn mz-right" data-mz-move="right" aria-label="Right">▶</button>
+                  <button type="button" class="mz-btn mz-down" data-mz-move="down" aria-label="Down">▼</button>
+                </div>
+              </div>
+              <p class="game-status" id="mz-status" aria-live="polite"></p>
+              <div class="game-actions"><button type="button" class="btn btn-ghost" id="mz-new">New maze</button></div>
+              <p class="puzzle-book">Little ones love mazes? <a href="/#kite-trail-mazes-jr">Kite Trail Mazes Jr.</a> has 80 big, easy mazes for ages 4 to 6, and <a href="/#maze-quest">Maze Quest</a> has 100 mazes for ages 6 to 10.</p>
+            </article>
+
+            <!-- Escape room -->
+            <article class="game" id="play-escape-room" data-game="escape-room" aria-labelledby="er-title" hidden>
+              <div class="game-head">
+                <span class="puzzle-date">For ages 8 to 12</span>
+                <h3 id="er-title">Escape the treehouse</h3>
+                <p>The treehouse door has a four-number lock. Each note pinned to the wall gives you one number, in order. Crack all four to get out.</p>
+              </div>
+              <ol class="er-clues">
+                <li><strong>Note 1:</strong> Take the number of sides on a triangle, add the number of sides on a square, then take away the number of wheels on a bicycle.</li>
+                <li><strong>Note 2:</strong> A sign on the wall says KITE = 4, FERN = 4 and LADDER = 6. What does TREEHOUSE equal?</li>
+                <li><strong>Note 3:</strong> The treehouse clock says 3 o'clock. Dinner is in 4 hours. What hour is dinner?</li>
+                <li><strong>Note 4:</strong> The last note just says OWT. Unscramble it to find the number.</li>
+              </ol>
+              <div class="er-lock" role="group" aria-label="Lock code">
+                <input class="er-digit" type="text" inputmode="numeric" autocomplete="off" aria-label="First number">
+                <input class="er-digit" type="text" inputmode="numeric" autocomplete="off" aria-label="Second number">
+                <input class="er-digit" type="text" inputmode="numeric" autocomplete="off" aria-label="Third number">
+                <input class="er-digit" type="text" inputmode="numeric" autocomplete="off" aria-label="Fourth number">
+              </div>
+              <div class="game-actions"><button type="button" class="btn btn-primary" id="er-try">Try the lock</button></div>
+              <p class="game-status" id="er-status" aria-live="polite"></p>
+              <details class="answer" id="er-hints" hidden>
+                <summary>Need a hint?</summary>
+                <ul>
+                  <li>Note 1: a triangle has 3 sides and a square has 4.</li>
+                  <li>Note 2: count the letters in each word.</li>
+                  <li>Note 3: count on 4 hours from 3.</li>
+                  <li>Note 4: OWT is a number word with its letters mixed up.</li>
+                </ul>
+              </details>
+              <p class="puzzle-book">Ready for a bigger adventure? <a href="/#kite-trail-escape-rooms">Kite Trail Escape Rooms</a> has 10 puzzle rooms for ages 8 to 12, from a pirate ship to a space station.</p>
+            </article>
+          </div>
+        </section>
+
+        <div class="section-head section-head-sub">
+          <h2>From Instagram and Pinterest</h2>
           <p>Every few days we share a free mini puzzle on Instagram and Pinterest. Give it a try, then tap "Show the answer" to check your work. Newest puzzle first.</p>
           <p class="puzzle-next" id="puzzle-next" hidden></p>
         </div>
@@ -64,7 +227,7 @@
             </div>
             <div class="puzzle-body">
               <span class="puzzle-date">December 26 · For kids</span>
-              <h2>Winter break maze, level 2</h2>
+              <h3>Winter break maze, level 2</h3>
               <p>Start at the kite and find your way to the fern. A little trickier than our first mini maze.</p>
               <details class="answer">
                 <summary>Show the answer</summary>
@@ -81,7 +244,7 @@
             </div>
             <div class="puzzle-body">
               <span class="puzzle-date">December 19 · Large print</span>
-              <h2>Mini 6 × 6 sudoku</h2>
+              <h3>Mini 6 × 6 sudoku</h3>
               <p>Fill every row, column and box of six with 1 to 6, once each. It has one solution, and you never need to guess.</p>
               <details class="answer">
                 <summary>Show the answer</summary>
@@ -105,7 +268,7 @@
             </div>
             <div class="puzzle-body">
               <span class="puzzle-date">December 14 · For kids</span>
-              <h2>Spot the 5 differences</h2>
+              <h3>Spot the 5 differences</h3>
               <p>Look closely at the snowman, the tree and the sky. There are 5 changes between the two pictures.</p>
               <details class="answer">
                 <summary>Show the answer</summary>
@@ -129,7 +292,7 @@
             </div>
             <div class="puzzle-body">
               <span class="puzzle-date">December 12 · Cozy whodunit</span>
-              <h2>Who baked what?</h2>
+              <h3>Who baked what?</h3>
               <p>Ada, Bea and Cal each brought one treat to the cookie swap: fudge, gingerbread or sugar cookies. Two clues are all you need.</p>
               <ol class="clues">
                 <li>Ada did not bring the fudge.</li>
@@ -150,7 +313,7 @@
             </div>
             <div class="puzzle-body">
               <span class="puzzle-date">December 11 · Large print</span>
-              <h2>Holiday baking word search</h2>
+              <h3>Holiday baking word search</h3>
               <p>Find all 8 words: cookie, sugar, oven, apron, ginger, butter, flour and icing.</p>
               <details class="answer">
                 <summary>Show the answer</summary>
@@ -212,5 +375,6 @@
     }
   })();
   </script>
+  <script src="/assets/js/games.js" defer></script>
 </body>
 </html>
