@@ -11,7 +11,7 @@ robots.txt, sitemap.xml
 assets/css/style.css
 assets/js/main.js   book filters + "Coming soon" buttons (the site still works without it)
 assets/fonts/       Fraunces + Source Sans 3, self-hosted (SIL Open Font License)
-assets/img/covers/  the 20 front covers (640 px WebP)
+assets/img/covers/  the 21 front covers (640 px WebP)
 assets/img/prints/  the 32 Etsy print and gift thumbnails (720 x 540 px WebP)
 assets/img/         favicon, app icon, logo, social-share image
 ```
@@ -48,6 +48,7 @@ assets/img/         favicon, app icon, logo, social-share image
 | Kite Trail Easter Egg Hunt (live) | `kite-trail-easter-egg-hunt` |
 | Pocket Case Files (live) | `pocket-case-files` |
 | Porch Light Valentine's Word Search (live) | `porch-light-valentines-word-search` |
+| Porch Light Cozy Case Files (live) | `porch-light-cozy-case-files` |
 
 Each book also has its own shareable link, for example `https://kitefernpress.com/#maze-quest`.
 
