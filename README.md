@@ -10,6 +10,8 @@ CNAME               tells GitHub Pages to serve the site at kitefernpress.com
 robots.txt, sitemap.xml
 assets/css/style.css
 assets/js/main.js   book filters + "Coming soon" buttons (the site still works without it)
+assets/js/games.js  the free puzzles you can play on /puzzles/ (word search, sudoku, whodunits, logic grid, maze, escape room)
+puzzles/index.html  free puzzles page: playable puzzles at the top, picture puzzles with answers below
 assets/fonts/       Fraunces + Source Sans 3, self-hosted (SIL Open Font License)
 assets/img/covers/  the 21 front covers (640 px WebP)
 assets/img/prints/  the 32 Etsy print and gift thumbnails (720 x 540 px WebP)
@@ -157,6 +159,20 @@ If you deactivate a listing (for example the Nutcracker prints after Christmas),
 so the link doesn't lead to an unavailable page.
 
 ---
+
+## Free puzzles you can play (/puzzles/)
+
+The top of `puzzles/index.html` has six puzzles people can play in the browser. All of them are written for
+Kitefern Press, and each one ends with a link to the matching book. They run entirely in the visitor's
+browser: nothing is sent or saved.
+
+- Link straight to one, for example in an Instagram or Pinterest post: `https://kitefernpress.com/puzzles/#play-word-search`,
+  `#play-sudoku`, `#play-whodunit`, `#play-logic-grid`, `#play-maze` or `#play-escape-room`.
+- To change the content, edit the data near the top of each section in `assets/js/games.js`
+  (word search grids and word lists, the three sudoku puzzles with their solutions, the whodunit cases).
+  The logic grid clues and the escape room notes are in `puzzles/index.html`.
+- A new word search grid must contain each word exactly once. A new sudoku must have one solution.
+  The maze makes a new random maze every time, so it needs no upkeep.
 
 ## Preview on your Mac
 
