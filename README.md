@@ -48,7 +48,7 @@ assets/img/         favicon, app icon, logo, social-share image
 | Kite Trail Easter Egg Hunt (live) | `kite-trail-easter-egg-hunt` |
 | Pocket Case Files (live) | `pocket-case-files` |
 | Porch Light Valentine's Word Search (live) | `porch-light-valentines-word-search` |
-| Porch Light Cozy Case Files (coming soon) | `porch-light-cozy-case-files` |
+| Porch Light Cozy Case Files (live) | `porch-light-cozy-case-files` |
 
 Each book also has its own shareable link, for example `https://kitefernpress.com/#maze-quest`.
 
