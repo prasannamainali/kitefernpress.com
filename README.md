@@ -1,6 +1,6 @@
 # kitefernpress.com
 
-The website for Kitefern Press. It's plain HTML and CSS with no build step and no framework. The only analytics is Cloudflare Web Analytics, which counts visits without cookies (see "See how many people visit" below).
+The website for Kitefern Press. It's plain HTML and CSS with no build step and no framework. The only analytics is Cloudflare Web Analytics, which counts visits without cookies (see "See how many people visit" below), plus a small counter of Buy button taps per book (see "See which books people tap toward Amazon").
 
 ```
 index.html          the whole site (one page)
@@ -9,7 +9,8 @@ CNAME               tells GitHub Pages to serve the site at kitefernpress.com
 .nojekyll           tells GitHub Pages to serve files exactly as they are
 robots.txt, sitemap.xml
 assets/css/style.css
-assets/js/main.js   book filters + "Coming soon" buttons (the site still works without it)
+assets/js/main.js   book filters, "Coming soon" buttons, Buy tap counting (the site still works without it)
+workers/tap-counter/ the Cloudflare Worker that counts Buy button taps (runs on Cloudflare, not GitHub Pages)
 assets/js/games.js  the free puzzles you can play on /puzzles/ (word search, sudoku, whodunits, logic grid, maze, escape room)
 puzzles/index.html  free puzzles page: playable puzzles at the top, picture puzzles with answers below
 assets/fonts/       Fraunces + Source Sans 3, self-hosted (SIL Open Font License)
@@ -219,3 +220,19 @@ It sets no cookies and doesn't follow visitors to other sites. It only counts a 
 To check visitors, open the Cloudflare dashboard (it works in a phone browser too) and go to **Web Analytics → kitefernpress.com**. It shows visits, page views, top pages, where visitors came from and their countries.
 
 If you ever turn the proxy off (grey cloud), the automatic script stops. Then copy the snippet from **Web Analytics → kitefernpress.com → Manage site** and paste it just before `</body>` in `index.html`, `puzzles/index.html` and `404.html`.
+
+---
+
+## See which books people tap toward Amazon (free)
+
+Every **Buy on Amazon** tap is counted per book by a small Cloudflare Worker (`workers/tap-counter/`) that runs at `kitefernpress.com/t/...`. The page sends the book's id with `navigator.sendBeacon`, so the Amazon link still opens straight away. It stores one number per book per day and nothing about the visitor: no cookies, no IP addresses.
+
+To read the counts, open your private stats link (it ends in `/t/stats?key=...`; keep it to yourself and bookmark it on your phone). It lists every book with taps today, in the last 7 and 30 days and all time, busiest first. Days are Hawaii time. Add `&format=json` to the link for the raw numbers. Without the right key the page says "Not found".
+
+Good to know:
+- New books are counted automatically: the Worker reads the list of books from the live home page.
+- A tap is a click toward Amazon, not a sale. Amazon Associates still shows what actually sold.
+- Repeat taps by the same visitor on the same book within 30 minutes count once, obvious bots are ignored and each book counts at most 1,000 taps a day.
+- Visitors whose browser blocks it, or who have JavaScript off, aren't counted. Their link still works.
+- It runs on Cloudflare's free plan (Workers and D1), far under the free limits.
+- If the proxy is ever turned off (grey cloud), the counter stops, but the Buy buttons keep working.
