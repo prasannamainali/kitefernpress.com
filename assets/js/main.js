@@ -59,7 +59,22 @@
     onScroll();
   }
 
-  // 4) Keep the copyright year current.
+  // 4) Count Buy button taps per book, so we can see which books people tap toward Amazon.
+  //    sendBeacon hands the book id to the browser and returns at once, so the Amazon link opens
+  //    straight away. No cookies and nothing about the visitor is sent. The counter itself is the
+  //    Cloudflare Worker in workers/tap-counter/. New books are counted with no change here.
+  function countTap(a) {
+    if (!a.hasAttribute("href") || !navigator.sendBeacon) return; // "Coming soon" buttons don't count
+    var book = a.closest(".book[id]");
+    if (!book) return;
+    try { navigator.sendBeacon("/t/tap", book.id); } catch (e) { /* never block the link */ }
+  }
+  document.querySelectorAll(".book a.buy").forEach(function (a) {
+    a.addEventListener("click", function () { countTap(a); });
+    a.addEventListener("auxclick", function (e) { if (e.button === 1) countTap(a); }); // middle-click
+  });
+
+  // 5) Keep the copyright year current.
   var y = document.getElementById("year");
   if (y) y.textContent = String(new Date().getFullYear());
 })();

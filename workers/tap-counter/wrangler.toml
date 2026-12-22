@@ -1,0 +1,16 @@
+# For reference and for deploying with wrangler if you ever want to.
+# The secrets STATS_KEY and SALT are set with `wrangler secret put`, never written here.
+name = "kitefern-tap-counter"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+workers_dev = false
+
+routes = [
+  { pattern = "kitefernpress.com/t/*", zone_name = "kitefernpress.com" },
+  { pattern = "www.kitefernpress.com/t/*", zone_name = "kitefernpress.com" },
+]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "kitefern-taps"
+database_id = "FILL-IN-AFTER-CREATING"
