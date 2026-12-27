@@ -8,6 +8,7 @@ index.html          the whole site (one page)
 CNAME               tells GitHub Pages to serve the site at kitefernpress.com
 .nojekyll           tells GitHub Pages to serve files exactly as they are
 robots.txt, sitemap.xml
+google936d7885552b2f7a.html  proves to Google Search Console that this site is yours, keep it
 assets/css/style.css
 assets/js/main.js   book filters, "Coming soon" buttons, Buy tap counting (the site still works without it)
 workers/tap-counter/ the Cloudflare Worker that counts Buy button taps (runs on Cloudflare, not GitHub Pages)
