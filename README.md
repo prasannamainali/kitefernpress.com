@@ -13,6 +13,8 @@ assets/js/main.js   book filters, "Coming soon" buttons, Buy tap counting (the s
 workers/tap-counter/ the Cloudflare Worker that counts Buy button taps (runs on Cloudflare, not GitHub Pages)
 assets/js/games.js  the free puzzles you can play on /puzzles/ (word search, sudoku, whodunits, logic grid, maze, escape room)
 puzzles/index.html  free puzzles page: playable puzzles at the top, picture puzzles with answers below
+printables/         free printables, one page per topic, each with a PDF in assets/printables/ and pictures in
+                    assets/img/printables/; the book cards on them are copies of the cards in index.html
 assets/fonts/       Fraunces + Source Sans 3, self-hosted (SIL Open Font License)
 assets/img/covers/  the 21 front covers (640 px WebP)
 assets/img/         favicon, app icon, logo, social-share image
