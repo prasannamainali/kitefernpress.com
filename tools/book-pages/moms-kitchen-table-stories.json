@@ -1,0 +1,68 @@
+{
+  "id": "moms-kitchen-table-stories",
+  "slug": "moms-kitchen-table-stories",
+  "seo_title": "Mom's Memory Journal: Mom's Kitchen Table Stories",
+  "meta": "A guided memory journal for Mom with 150+ prompts, 8 recipe pages and a chapter about raising you. Look inside Mom's Kitchen Table Stories.",
+  "inside": [
+    {
+      "page": 9,
+      "caption": "A question page with room to write",
+      "alt": "Journal page asking What were your parents like, with ruled lines for the answer"
+    },
+    {
+      "page": 82,
+      "caption": "One of 8 recipe pages",
+      "alt": "Recipe page with space for ingredients, directions and the story behind the recipe"
+    },
+    {
+      "page": 91,
+      "caption": "From the chapter Raising Me",
+      "alt": "Journal page asking What do you remember about the day I was born, with ruled lines for the answer"
+    }
+  ],
+  "body": [
+    {
+      "h2": "The questions you always meant to ask"
+    },
+    {
+      "p": "Most of us know our mothers as mothers. This journal asks about the rest as well: the house she grew up in, her first job, the boldest thing she did in her twenties. The chapters follow her life in order, from In the Beginning to Wisdom & Reflections."
+    },
+    {
+      "h2": "A chapter about you"
+    },
+    {
+      "p": "Raising Me is the part most children turn to first. It asks what she remembers about the day you were born, how your name was chosen and which age of yours she liked best."
+    },
+    {
+      "h2": "More than questions"
+    },
+    {
+      "ul": [
+        "A family tree and an All About Me page",
+        "Eight recipe pages, each with space for the story behind the dish",
+        "Favorites lists and a quick round of This or That",
+        "A three-page letter to her child"
+      ]
+    },
+    {
+      "h2": "Good to know"
+    },
+    {
+      "ul": [
+        "Questions are printed at about 14 point, with wide lines for writing.",
+        "There's room for photos on four pages, and blank lined pages at the end.",
+        "Nothing has to be filled in order. Mom can skip a question and come back to it."
+      ]
+    }
+  ],
+  "free": {
+    "href": "/printables/questions-to-ask-grandparents/",
+    "who": "Questions for grandparents",
+    "pick": "50 good ones, and most suit parents too.",
+    "go": "Print it free"
+  },
+  "related": [
+    "dads-front-porch-stories",
+    "grandmas-kitchen-table-stories"
+  ]
+}

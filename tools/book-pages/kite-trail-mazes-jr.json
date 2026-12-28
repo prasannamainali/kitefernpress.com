@@ -1,0 +1,66 @@
+{
+  "id": "kite-trail-mazes-jr",
+  "slug": "kite-trail-mazes-jr",
+  "seo_title": "Easy Mazes for Kids Ages 4-6: Kite Trail Mazes Jr.",
+  "meta": "80 big, easy mazes for kids ages 4 to 6, with extra-wide paths, pictures to color, solutions and a certificate. Look inside Kite Trail Mazes Jr.",
+  "inside": [
+    {
+      "page": 8,
+      "caption": "Maze 2, from the Tiny Mazes",
+      "alt": "Very simple maze titled Cheese, Please! where a mouse finds the cheese"
+    },
+    {
+      "page": 40,
+      "caption": "Maze 33, from the Little Mazes",
+      "alt": "Simple maze titled Hungry Bear where a bear finds the honey"
+    },
+    {
+      "page": 80,
+      "caption": "Maze 71, from the Big Kid Mazes",
+      "alt": "Larger maze titled Sunny Day where a turtle gets to the sunshine"
+    }
+  ],
+  "body": [
+    {
+      "h2": "Made for a first try"
+    },
+    {
+      "p": "The first mazes have only a few walls and paths wide enough for a crayon. Children can trace the way with a finger, then draw it. The how-to page has a practice maze to do together."
+    },
+    {
+      "h2": "Four small steps up"
+    },
+    {
+      "ul": [
+        "Tiny Mazes: 1 to 20",
+        "Little Mazes: 21 to 40",
+        "Bigger Mazes: 41 to 60",
+        "Big Kid Mazes: 61 to 80"
+      ]
+    },
+    {
+      "p": "A mouse wants its cheese, a kitty is looking for its ball and a turtle would like some sun. The same friends come back at each level, so a child can see how much more they can do."
+    },
+    {
+      "h2": "Good to know"
+    },
+    {
+      "ul": [
+        "One maze to a page, with pictures to color.",
+        "A star chart has a star to color for every maze.",
+        "Solutions for grown-ups are at the back, along with a Maze Explorer award.",
+        "Ready for more? Maze Quest picks up at age 6."
+      ]
+    }
+  ],
+  "free": {
+    "href": "/puzzles/#play-maze",
+    "who": "A free maze",
+    "pick": "A new one every time, in three sizes.",
+    "go": "Play it free"
+  },
+  "related": [
+    "maze-quest",
+    "kite-trail-easter-egg-hunt"
+  ]
+}

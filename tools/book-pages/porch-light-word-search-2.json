@@ -1,0 +1,65 @@
+{
+  "id": "porch-light-word-search-2",
+  "slug": "remember-when-volume-2",
+  "seo_title": "Remember When, Volume 2: '60s to '80s Large Print Word Search",
+  "meta": "100 more large print word searches, with themes from the 1960s, '70s and '80s: roller rinks, disco, mixtapes and arcades. One per page, full solutions.",
+  "inside": [
+    {
+      "page": 7,
+      "caption": "Puzzle 1, The Roller Rink",
+      "alt": "Word search page titled The Roller Rink, with a 15 by 15 letter grid and a word list to tick off"
+    },
+    {
+      "page": 18,
+      "caption": "Puzzle 12, The Mixtape",
+      "alt": "Word search page titled The Mixtape, with words such as cassette, rewind and boombox"
+    },
+    {
+      "page": 58,
+      "caption": "Puzzle 51, the first of the harder half",
+      "alt": "Word search page titled Birds of Lake and Sky, with words such as heron, osprey and loon"
+    }
+  ],
+  "body": [
+    {
+      "h2": "From the roller rink to the arcade"
+    },
+    {
+      "p": "Volume 2 moves the clock forward a little. All 100 themes are new, so it works as a follow-up to the first book or as a place to start. A few of them:"
+    },
+    {
+      "ul": [
+        "Disco Fever, Prom Night and Eighties Fashion",
+        "Arcade Days, Game Show Night and Meet Me at the Mall",
+        "The Burger Stand, The Casserole Club and Classic Desserts",
+        "Muscle Cars, The Moon Landing and Summer of Love"
+      ]
+    },
+    {
+      "h2": "Two levels"
+    },
+    {
+      "p": "The first 50 puzzles are warm-ups, with words that read forward only. The second 50 hide words in every direction, including backward."
+    },
+    {
+      "h2": "Good to know"
+    },
+    {
+      "ul": [
+        "Letters in the grid are about 20 point, and the word lists about 15 point.",
+        "One puzzle to a page, with boxes to tick beside each word.",
+        "The solutions are at the back, four to a page, so they're printed smaller than the puzzles."
+      ]
+    }
+  ],
+  "free": {
+    "href": "/puzzles/#play-word-search",
+    "who": "A free word search",
+    "pick": "Play one on your phone or computer.",
+    "go": "Play it free"
+  },
+  "related": [
+    "remember-when",
+    "porch-light-christmas"
+  ]
+}

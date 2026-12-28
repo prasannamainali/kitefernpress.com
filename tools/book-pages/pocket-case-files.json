@@ -1,0 +1,60 @@
+{
+  "id": "pocket-case-files",
+  "slug": "pocket-case-files",
+  "seo_title": "Pocket Case Files: 30 Two-Minute Whodunits",
+  "meta": "30 short whodunit puzzles set in a seaside town: three suspects, one giveaway clue and full solutions. A pocket-size mystery puzzle book for adults and teens.",
+  "inside": [
+    {
+      "page": 12,
+      "caption": "Case 3, Wet Paint: read the story",
+      "alt": "Story page for case 3, Wet Paint, about a smudge on freshly painted railings"
+    },
+    {
+      "page": 13,
+      "caption": "Then make your case",
+      "alt": "Case board page for Wet Paint with three suspects to tick, a question and lines for a theory"
+    },
+    {
+      "page": 6,
+      "caption": "The map of Brindle Cove",
+      "alt": "Hand-drawn style map of the seaside town of Brindle Cove with its lighthouse, harbour and café"
+    }
+  ],
+  "body": [
+    {
+      "h2": "How a case works"
+    },
+    {
+      "p": "The story is on the left page. On the right are the suspects, the question and room for your theory. Somewhere in the story is one detail that can't be true, or that only the culprit could know. Spot it and you've solved the case."
+    },
+    {
+      "p": "If you're stuck, there's a nudge at the bottom of the page, printed upside down so you don't read it by accident."
+    },
+    {
+      "h2": "Nobody gets hurt"
+    },
+    {
+      "p": "Brindle Cove's mysteries are about missing bells, borrowed pies and torn tickets. Hattie Quill, the retired harbour master who runs the café, has usually worked it out before her tea gets cold. Titles include High Water at Gull Rock, A Knot No Sailor Ties and Ice That Wasn't There."
+    },
+    {
+      "h2": "Good to know"
+    },
+    {
+      "ul": [
+        "The cases are graded: 7 gentle, 15 tricky and 8 fiendish.",
+        "The print is ordinary paperback size, about 11 point. If you'd like large print, try Porch Light Cozy Case Files, set in the same town.",
+        "A guide and planning pages at the back help you write a mystery of your own."
+      ]
+    }
+  ],
+  "free": {
+    "href": "/printables/short-whodunits/",
+    "who": "Short whodunits",
+    "pick": "Three two-minute cases with answers.",
+    "go": "Print it free"
+  },
+  "related": [
+    "porch-light-cozy-case-files",
+    "porch-light-christmas-logic-puzzles"
+  ]
+}

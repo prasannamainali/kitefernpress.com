@@ -1,0 +1,66 @@
+{
+  "id": "the-countdown-chronicle",
+  "slug": "the-countdown-chronicle",
+  "seo_title": "Family Advent Game Book: The Countdown Chronicle",
+  "meta": "24 nights of Kids vs. Grown-Ups games, headlines and interviews from December 1 to Christmas Eve. Look inside The Countdown Chronicle, an Advent game book.",
+  "inside": [
+    {
+      "page": 9,
+      "caption": "The front page for December 1",
+      "alt": "Newspaper style page with space for a headline, a hand-drawn photo, the weather and the story of the day"
+    },
+    {
+      "page": 10,
+      "caption": "Night 1's game, the kids' copy",
+      "alt": "Word search titled The Great Word Hunt, marked Kids' copy, for a race between two teams"
+    },
+    {
+      "page": 8,
+      "caption": "All 24 editions",
+      "alt": "Contents page listing 24 nightly editions and their games"
+    }
+  ],
+  "body": [
+    {
+      "h2": "What happens each night"
+    },
+    {
+      "ul": [
+        "The Front Page: write the headline, draw the photo and report the news from your house.",
+        "The Sports Page: Team Kids plays Team Grown-Ups at something new.",
+        "The Features: an interview, then a comic, a poll or a review.",
+        "The Kindness Desk: one good deed to do together."
+      ]
+    },
+    {
+      "p": "Most nights take 20 to 40 minutes. On a busy one, just do the front page."
+    },
+    {
+      "h2": "24 different games"
+    },
+    {
+      "p": "There are pencil games, a maze race, a secret code, a carol hum-off, sudoku, charades and a logic mystery about mixed-up mittens. Younger kids get a head start in the races. The Christmas Eve Quiz is worth enough points that either team can still win."
+    },
+    {
+      "h2": "Good to know"
+    },
+    {
+      "ul": [
+        "You need pencils, a timer and something to color with.",
+        "Best for ages 6 and up, playing with grown-ups. One kid and one grown-up is enough.",
+        "There's an answer key, plus blank boards for rematches.",
+        "Once it's filled in, it's a record of your family's December to read again next year."
+      ]
+    }
+  ],
+  "free": {
+    "href": "/printables/would-you-rather-questions/",
+    "who": "Would you rather",
+    "pick": "60 questions for ages 6 to 12.",
+    "go": "Print it free"
+  },
+  "related": [
+    "the-midnight-countdown",
+    "kite-trail-would-you-rather-christmas"
+  ]
+}

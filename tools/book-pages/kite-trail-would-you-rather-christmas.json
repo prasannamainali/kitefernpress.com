@@ -1,0 +1,63 @@
+{
+  "id": "kite-trail-would-you-rather-christmas",
+  "slug": "kite-trail-would-you-rather-christmas",
+  "seo_title": "Would You Rather? Christmas Edition for Kids Ages 6-12",
+  "meta": "300 Christmas would you rather questions for kids ages 6 to 12 and the whole family, in 10 chapters with a scoring game. Look inside the book.",
+  "inside": [
+    {
+      "page": 6,
+      "caption": "Questions 1 to 3",
+      "alt": "Three would you rather questions, each with an A and B choice and a line for the reason"
+    },
+    {
+      "page": 5,
+      "caption": "Each chapter opens with a scoreboard",
+      "alt": "Chapter page titled North Pole Jobs with a scoreboard for up to four players"
+    },
+    {
+      "page": 115,
+      "caption": "Make your own",
+      "alt": "Page with three blank would you rather questions to fill in"
+    }
+  ],
+  "body": [
+    {
+      "h2": "The answer is only half of it"
+    },
+    {
+      "p": "Would you rather taste Santa's cookies or test-ride the sleds? Everyone picks, and then everyone has to finish the sentence \"Because...\" The Reader gives a point for the funniest or best reason, so a good argument beats a sensible choice."
+    },
+    {
+      "h2": "Ten chapters of 30"
+    },
+    {
+      "ul": [
+        "North Pole Jobs, Snow Day and Holiday Feast & Treats",
+        "Cozy Nights, Magical Powers and Reindeer & Animal Friends",
+        "Gift Mix-Ups and Wild Winter Adventures",
+        "Totally Gross-ish and Tough Choices"
+      ]
+    },
+    {
+      "h2": "Good to know"
+    },
+    {
+      "ul": [
+        "At 6 × 9 inches it fits a backpack or a glove box.",
+        "Playing takes two to four people, or more. Read alone, it makes a quiz for later.",
+        "Four pages at the end are for writing your own questions.",
+        "A certificate crowns the Family Champion."
+      ]
+    }
+  ],
+  "free": {
+    "href": "/printables/would-you-rather-questions/",
+    "who": "Would you rather",
+    "pick": "60 questions for ages 6 to 12.",
+    "go": "Print it free"
+  },
+  "related": [
+    "kite-trail-christmas",
+    "the-countdown-chronicle"
+  ]
+}

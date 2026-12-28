@@ -1,0 +1,64 @@
+{
+  "id": "porch-light-sudoku",
+  "slug": "porch-light-sudoku",
+  "seo_title": "Large Print Sudoku for Seniors: 200 Puzzles",
+  "meta": "200 large print sudoku puzzles, easy to hard, just two to a page, with solutions. Look inside Porch Light Sudoku from Kitefern Press.",
+  "inside": [
+    {
+      "page": 6,
+      "caption": "Puzzles 1 and 2, easy",
+      "alt": "Two easy sudoku puzzles on one page with large bold numbers"
+    },
+    {
+      "page": 83,
+      "caption": "Puzzles 151 and 152, hard",
+      "alt": "Two hard sudoku puzzles on one page with large bold numbers"
+    },
+    {
+      "page": 3,
+      "caption": "How to play, with a warm-up",
+      "alt": "How to Play page with the rules, four tips and a sample puzzle"
+    }
+  ],
+  "body": [
+    {
+      "h2": "Room to think"
+    },
+    {
+      "p": "Two puzzles to a page leaves space around each grid for the small pencil numbers that sudoku always seems to need. The squares are big enough to write in comfortably, and the printed numbers are bold enough to read without hunting for your glasses."
+    },
+    {
+      "h2": "Three levels"
+    },
+    {
+      "ul": [
+        "Easy: puzzles 1 to 80",
+        "Medium: puzzles 81 to 150",
+        "Hard: puzzles 151 to 200"
+      ]
+    },
+    {
+      "p": "Never played? Start with the how-to page. It covers the rules in a few lines and has a warm-up puzzle, with its answer on the next page."
+    },
+    {
+      "h2": "Good to know"
+    },
+    {
+      "ul": [
+        "The numbers in the puzzles are about 23 point.",
+        "Every puzzle has exactly one solution, and logic will get you there.",
+        "The solutions are at the back, six to a page, so they're printed smaller than the puzzles."
+      ]
+    }
+  ],
+  "free": {
+    "href": "/puzzles/#play-sudoku",
+    "who": "A free mini sudoku",
+    "pick": "Three levels, right in your browser.",
+    "go": "Play it free"
+  },
+  "related": [
+    "remember-when",
+    "porch-light-cozy-case-files"
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "the-lost-cat-trail",
+  "slug": "the-lost-cat-trail",
+  "seo_title": "Cozy Map Logic Puzzles for Adults: The Lost Cat Trail",
+  "meta": "72 cozy map logic puzzles: read the marks on a cat's coat, trace the one route that fits and find her basket. Look inside The Lost Cat Trail.",
+  "inside": [
+    {
+      "page": 6,
+      "caption": "A worked example to start",
+      "alt": "Village map with a worked example of a trail puzzle and the reasoning in five steps"
+    },
+    {
+      "page": 4,
+      "caption": "The neighbors at their windows",
+      "alt": "Page titled Meet the neighbors with small portraits of sixteen villagers"
+    },
+    {
+      "page": 5,
+      "caption": "How to follow the trail",
+      "alt": "How-to page with six steps and a guide to reading a coat card"
+    }
+  ],
+  "body": [
+    {
+      "h2": "Follow the cat by reading her coat"
+    },
+    {
+      "p": "The mill leaves flour, the coal yard leaves soot and the duck pond washes it all off. Each neighbor tells you what they saw on her when she passed, or that no cat came by at all. Put the sightings together and only one trail fits."
+    },
+    {
+      "h2": "Eight chapters, eight twists"
+    },
+    {
+      "ul": [
+        "Flour and Soot, then The Duck Pond",
+        "Fog, then Garden Walls",
+        "Bruno, then The Magpie",
+        "Two Cats, then The Wrong Night"
+      ]
+    },
+    {
+      "h2": "Good to know"
+    },
+    {
+      "ul": [
+        "Every map has one answer, and you never need to guess.",
+        "Each trail has two nudges, and the solutions draw every route.",
+        "The print is ordinary size, not large print.",
+        "Make your own trail at the back when you've found her for the last time."
+      ]
+    }
+  ],
+  "free": {
+    "href": "/puzzles/#play-logic-grid",
+    "who": "A free logic grid",
+    "pick": "A short clue puzzle to try in your browser.",
+    "go": "Play it free"
+  },
+  "related": [
+    "porch-light-cozy-case-files",
+    "pocket-case-files"
+  ]
+}

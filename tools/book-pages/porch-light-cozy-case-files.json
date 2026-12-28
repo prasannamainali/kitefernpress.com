@@ -1,0 +1,58 @@
+{
+  "id": "porch-light-cozy-case-files",
+  "slug": "porch-light-cozy-case-files",
+  "seo_title": "Large Print Whodunit Logic Puzzles for Seniors",
+  "meta": "60 cozy whodunit logic puzzles with large print cases, roomy grids and full solutions. No murders, just small-town mysteries. Look inside the book.",
+  "inside": [
+    {
+      "page": 12,
+      "caption": "Case 3: the story and witness notes",
+      "alt": "Case page titled The Silent Hand Bell with the key evidence in a box and five witness notes in large print"
+    },
+    {
+      "page": 13,
+      "caption": "The casebook page beside it",
+      "alt": "Casebook page with three suspects, an empty elimination grid and a box for the verdict"
+    },
+    {
+      "page": 5,
+      "caption": "A worked example to start",
+      "alt": "Page titled A Worked Example showing a finished grid and the reasoning behind it"
+    }
+  ],
+  "body": [
+    {
+      "h2": "A year in Brindle Cove"
+    },
+    {
+      "p": "The book follows the seasons, 15 cases to each. Spring has three suspects per case. Summer and autumn have four, and by winter there are five. The Bandstand Banner, The Melted Sundae and The Snowman Swap give you an idea of how serious the crimes are."
+    },
+    {
+      "h2": "How to crack a case"
+    },
+    {
+      "p": "Each case tells you one thing about the culprit, such as where they were or what they were carrying. The witness notes help you rule things out on the grid until only one person fits. Every note is true, and you never have to guess."
+    },
+    {
+      "h2": "Good to know"
+    },
+    {
+      "ul": [
+        "Case stories and witness notes are in 17 point print. Grid labels and solutions are smaller, about 13 point.",
+        "The case and its grid always face each other.",
+        "There's a step-by-step guide at the front if you've never tried a logic grid.",
+        "Pocket Case Files is set in the same town, with shorter cases in a smaller book."
+      ]
+    }
+  ],
+  "free": {
+    "href": "/puzzles/#play-logic-grid",
+    "who": "A free logic grid",
+    "pick": "See how the grid works before you buy.",
+    "go": "Play it free"
+  },
+  "related": [
+    "pocket-case-files",
+    "porch-light-christmas-logic-puzzles"
+  ]
+}
