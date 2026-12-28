@@ -16,7 +16,7 @@ What it does:
   2. Adds an <article class="book"> card to index.html, after the book named in "after"
      (or at the end of the grid), with the Amazon affiliate link
      https://www.amazon.com/dp/<ASIN>?tag=<tag>.
-  3. Updates the filter counts, the "N paperbacks" line, sitemap.xml <lastmod>
+  3. Updates the filter counts, the "N books" line, sitemap.xml <lastmod>
      and the book table in README.md.
 
 It refuses to add a book that is already on the page (unless it is only
@@ -148,8 +148,8 @@ def update_counts(page):
         page = re.sub(rf'(data-filter="{c}"[^<]*<span class="count">)\d+',
                       rf"\g<1>{books.count(c)}", page)
     word = NUMBER_WORDS[total] if total < len(NUMBER_WORDS) else str(total)
-    page = re.sub(r"<p>[A-Za-z-]+ paperbacks in four collections\.",
-                  f"<p>{word} paperbacks in four collections.", page)
+    page = re.sub(r"<p>[A-Za-z-]+ books in four collections\.",
+                  f"<p>{word} books in four collections.", page)
     return page, total
 
 
