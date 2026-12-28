@@ -1,0 +1,67 @@
+{
+  "id": "the-midnight-countdown",
+  "slug": "the-midnight-countdown",
+  "seo_title": "New Year's Eve Family Game Book: The Midnight Countdown",
+  "meta": "Twelve rounds of Kids vs. Grown-Ups games for New Year's Eve, with a family time capsule to open next year. Look inside The Midnight Countdown.",
+  "inside": [
+    {
+      "page": 9,
+      "caption": "Round 1 opens",
+      "alt": "Page with a clock face, a look-back question, lines for each team and a box to draw the year"
+    },
+    {
+      "page": 10,
+      "caption": "Round 1's game, the kids' copy",
+      "alt": "Word search titled Confetti Word Hunt, marked Kids' copy, for a race between two teams"
+    },
+    {
+      "page": 12,
+      "caption": "The Midnight Desk",
+      "alt": "Page with three interview questions, a time capsule line, a prediction and a ten-second dare"
+    }
+  ],
+  "body": [
+    {
+      "h2": "Pick a plan for your evening"
+    },
+    {
+      "ul": [
+        "The full night: all 12 rounds, starting about four hours before midnight",
+        "The short night: six rounds, starting about two hours before",
+        "Noon Year's Eve: any six rounds, counting down to noon or to bedtime for little ones"
+      ]
+    },
+    {
+      "h2": "One round, four pages"
+    },
+    {
+      "p": "First everyone looks back at a part of the year. Then the two teams play a game, from Countdown Categories and Confetti Squares to charades and Midnight Sudoku. Last comes the Midnight Desk, with an interview, a prediction and a dare that takes ten seconds."
+    },
+    {
+      "h2": "For next year, too"
+    },
+    {
+      "p": "Each round adds a line to the family time capsule. Put the book away with the decorations, open it next December 31 and see whose predictions came true."
+    },
+    {
+      "h2": "Good to know"
+    },
+    {
+      "ul": [
+        "You need pencils, a timer, at least one kid and at least one grown-up.",
+        "Best for ages 6 and up.",
+        "A scoreboard, an answer key, rematch boards and a champions certificate are included."
+      ]
+    }
+  ],
+  "free": {
+    "href": "/printables/would-you-rather-questions/",
+    "who": "Would you rather",
+    "pick": "60 questions for ages 6 to 12.",
+    "go": "Print it free"
+  },
+  "related": [
+    "the-countdown-chronicle",
+    "kite-trail-would-you-rather-christmas"
+  ]
+}

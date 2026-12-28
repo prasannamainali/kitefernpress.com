@@ -1,0 +1,64 @@
+{
+  "id": "caregiver-daily-log-book",
+  "slug": "caregiver-daily-log-book",
+  "seo_title": "Caregiver Daily Log Book: 90-Day Care Journal",
+  "meta": "A 90-day caregiver log for medications, vitals, meals, mood and appointments, with 13 weekly reviews. Look inside the Caregiver Daily Log Book.",
+  "inside": [
+    {
+      "page": 16,
+      "caption": "One page for each day",
+      "alt": "Daily log page with sections for medications given, vital signs, meals and fluids, personal care and notes"
+    },
+    {
+      "page": 23,
+      "caption": "A review every seven days",
+      "alt": "Weekly review page with space for changes noticed, appointments, questions and a caregiver check-in"
+    },
+    {
+      "page": 7,
+      "caption": "The medication list",
+      "alt": "Medication list page with columns for dose, how often, purpose, prescriber and dates"
+    }
+  ],
+  "body": [
+    {
+      "h2": "When more than one person helps"
+    },
+    {
+      "p": "A sister does mornings, an aide comes at noon and you're there on weekends. The log gives all of you the same page to write on, with a space at the bottom for whoever comes next."
+    },
+    {
+      "h2": "What's in it"
+    },
+    {
+      "ul": [
+        "90 daily pages: medications given, vital signs, meals and fluids, mood, sleep, pain and personal care",
+        "13 weekly reviews, each with a short check-in for the caregiver",
+        "A care profile, emergency contacts, medical history and a four-page medication list",
+        "Logs for blood pressure, blood sugar, weight, symptoms and incidents",
+        "Appointment pages and a place to save up questions for the doctor"
+      ]
+    },
+    {
+      "h2": "Good to know"
+    },
+    {
+      "ul": [
+        "The pages are letter size, so there's room to write. The form labels are ordinary size print, not large print.",
+        "It's undated, so you can start on any day.",
+        "The buyer may copy the blank pages for their own caregiving.",
+        "Keep it somewhere safe. A filled-in log holds private health information."
+      ]
+    }
+  ],
+  "free": {
+    "href": "/printables/caregiver-daily-log/",
+    "who": "Caregiver daily log",
+    "pick": "One clear page for each day.",
+    "go": "Print it free"
+  },
+  "related": [
+    "moms-kitchen-table-stories",
+    "remember-when"
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "maze-quest",
+  "slug": "maze-quest",
+  "seo_title": "Maze Quest: 100 Mazes for Kids Ages 6-10",
+  "meta": "100 mazes for kids ages 6 to 10 in four levels, with shape mazes, round mazes, solutions and a certificate. Look inside Maze Quest from Kitefern Press.",
+  "inside": [
+    {
+      "page": 7,
+      "caption": "Maze 1, easy",
+      "alt": "Maze titled Puppy Path, with wide paths from START to FINISH"
+    },
+    {
+      "page": 10,
+      "caption": "Maze 4, one of the shape mazes",
+      "alt": "Heart-shaped maze titled Big Heart"
+    },
+    {
+      "page": 60,
+      "caption": "Maze 52, hard",
+      "alt": "Dense square maze titled Sweet Shop"
+    }
+  ],
+  "body": [
+    {
+      "h2": "Four levels, 25 mazes each"
+    },
+    {
+      "p": "Easy mazes have big, friendly paths. By Expert, the walls are close together and the dead ends go on for a while. A six-year-old and a ten-year-old can share the book and both find their level."
+    },
+    {
+      "h2": "A little mission every time"
+    },
+    {
+      "p": "No maze is just a maze. There's a castle to reach, a dragon's den to get through, a snow fort to sneak around and a pizza to escape from the middle of. The shape mazes include hearts, stars and rockets, and the round ones start in the center and work outward."
+    },
+    {
+      "h2": "Good to know"
+    },
+    {
+      "ul": [
+        "One maze to a page, each with a space to write your time.",
+        "A progress tracker has a circle to color for each of the 100 mazes.",
+        "A how-to page and a practice maze come first.",
+        "For ages 4 to 6, Kite Trail Mazes Jr. has wider paths and simpler pages."
+      ]
+    }
+  ],
+  "free": {
+    "href": "/puzzles/#play-maze",
+    "who": "A free maze",
+    "pick": "A new one every time, in three sizes.",
+    "go": "Play it free"
+  },
+  "related": [
+    "kite-trail-mazes-jr",
+    "kite-trail-escape-rooms"
+  ]
+}

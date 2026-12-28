@@ -1,0 +1,65 @@
+{
+  "id": "porch-light-valentines-word-search",
+  "slug": "porch-light-valentines-word-search",
+  "seo_title": "Large Print Valentine's Word Search for Seniors",
+  "meta": "100 large print word searches about love, family and friends, with 10 love story pages to fill in and full solutions. A gentle Valentine's Day gift.",
+  "inside": [
+    {
+      "page": 5,
+      "caption": "Puzzle 1, Valentine's Day",
+      "alt": "Word search page titled Valentine's Day, with a 15 by 15 letter grid and a word list to tick off"
+    },
+    {
+      "page": 15,
+      "caption": "How We Met, the first of 10 memory pages",
+      "alt": "Page titled How We Met with prompts such as Where we met and What I noticed first, and lines to write on"
+    },
+    {
+      "page": 71,
+      "caption": "Puzzle 61, the first of the challenge puzzles",
+      "alt": "Word search page titled Anniversary Gifts, with words such as crystal, pearl and sapphire"
+    }
+  ],
+  "body": [
+    {
+      "h2": "Ten chapters about love"
+    },
+    {
+      "p": "Not every Valentine is a sweetheart. There are chapters for courting days and wedding bells, and others for the friends, family and pets who deserve a card too:"
+    },
+    {
+      "ul": [
+        "Be My Valentine, Hearts and Flowers and Sweet Treats",
+        "Courting Days, Love Letters and Poems and Wedding Bells",
+        "Happily Ever After and Love Around the World",
+        "All Kinds of Love and Forever and Always"
+      ]
+    },
+    {
+      "h2": "A love story in your own words"
+    },
+    {
+      "p": "After every tenth puzzle there's a page to write on: How We Met, Our First Date, A Love Letter, Advice for Young Sweethearts and more. By the last chapter there are ten of them, and that makes the book a lovely one to pass on."
+    },
+    {
+      "h2": "Good to know"
+    },
+    {
+      "ul": [
+        "Puzzles 1 to 60 are gentle, with words that never run backward. Puzzles 61 to 100 use all eight directions.",
+        "Letters in the grid are about 18 point, and the word lists about 14 point.",
+        "The solutions have every word circled. They're printed small, four to a page."
+      ]
+    }
+  ],
+  "free": {
+    "href": "/printables/valentines-word-search/",
+    "who": "Valentine's word search",
+    "pick": "Three large print puzzles with answers.",
+    "go": "Print it free"
+  },
+  "related": [
+    "remember-when",
+    "porch-light-sudoku"
+  ]
+}

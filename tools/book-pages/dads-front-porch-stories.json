@@ -1,0 +1,67 @@
+{
+  "id": "dads-front-porch-stories",
+  "slug": "dads-front-porch-stories",
+  "seo_title": "Dad's Memory Journal: Dad's Front Porch Stories",
+  "meta": "A guided memory journal for Dad with 150+ prompts, 6 How To pages and a chapter about raising you. Look inside Dad's Front Porch Stories.",
+  "inside": [
+    {
+      "page": 9,
+      "caption": "A question page with room to write",
+      "alt": "Journal page asking What were your parents like, with ruled lines for the answer"
+    },
+    {
+      "page": 82,
+      "caption": "One of 6 How To pages",
+      "alt": "How To page with space for what you will need, numbered steps and Dad's tip"
+    },
+    {
+      "page": 91,
+      "caption": "From the chapter Raising Me",
+      "alt": "Journal page asking What do you remember about the day I was born, with ruled lines for the answer"
+    }
+  ],
+  "body": [
+    {
+      "h2": "For the dad who says he has no stories"
+    },
+    {
+      "p": "Small questions get better answers than big ones. This journal asks who taught him to fix things and what he got in trouble for, and lets the stories come from there. A few lines a week is plenty."
+    },
+    {
+      "h2": "Dad's Workbench"
+    },
+    {
+      "p": "Six pages are set aside for things he knows how to do and you'd like to learn. Each has a list of what you'll need, numbered steps and a space for his tip, or for how he learned it. Two recipe pages follow, for whatever he's known for in the kitchen."
+    },
+    {
+      "h2": "Also inside"
+    },
+    {
+      "ul": [
+        "Raising Me, a chapter about your early years as he saw them",
+        "A family tree, favorites lists and This or That",
+        "A three-page letter to his child"
+      ]
+    },
+    {
+      "h2": "Good to know"
+    },
+    {
+      "ul": [
+        "Questions are printed at about 14 point, with wide lines for writing.",
+        "There's room for photos on four pages, and blank lined pages at the end.",
+        "Nothing has to be filled in order. Dad can skip a question and come back to it."
+      ]
+    }
+  ],
+  "free": {
+    "href": "/printables/questions-to-ask-grandparents/",
+    "who": "Questions for grandparents",
+    "pick": "50 good ones, and most suit parents too.",
+    "go": "Print it free"
+  },
+  "related": [
+    "moms-kitchen-table-stories",
+    "grandpas-front-porch-stories"
+  ]
+}

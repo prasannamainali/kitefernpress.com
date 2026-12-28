@@ -1,0 +1,62 @@
+{
+  "id": "kite-trail-easter-egg-hunt",
+  "slug": "kite-trail-easter-egg-hunt",
+  "seo_title": "Easter Activity Book for Kids Ages 4-8",
+  "meta": "84 Easter activities for kids ages 4 to 8 with a hidden Star Egg on every one: mazes, dot-to-dot, counting and coloring. Look inside Kite Trail Easter Egg Hunt.",
+  "inside": [
+    {
+      "page": 5,
+      "caption": "An early maze. Can you spot the Star Egg?",
+      "alt": "Simple maze titled Chick to the Basket with a small star egg hidden at the bottom of the page"
+    },
+    {
+      "page": 15,
+      "caption": "A tracing page",
+      "alt": "Tracing page titled Follow the Paths with four dotted lines linking animals to flowers"
+    },
+    {
+      "page": 88,
+      "caption": "The Egg Tally",
+      "alt": "Egg Tally page with an outline egg to color for each activity page"
+    }
+  ],
+  "body": [
+    {
+      "h2": "An egg hunt that lasts longer than Easter morning"
+    },
+    {
+      "p": "One small egg with a star on it hides on each of the 84 activity pages. When kids find it they tick a box and color that page's egg on the Egg Tally. All 84 earn the Golden Egg Certificate."
+    },
+    {
+      "h2": "What there is to do"
+    },
+    {
+      "ul": [
+        "15 mazes, four of them egg-shaped, and 10 dot-to-dots",
+        "8 counting pages, 5 adding pages and 7 spot the differences",
+        "6 word finds with words that only go across or down",
+        "Coloring, tracing, matching, patterns and eggs to design"
+      ]
+    },
+    {
+      "h2": "Good to know"
+    },
+    {
+      "ul": [
+        "Pages start easy and get a little harder toward the end.",
+        "Crayons and colored pencils work best. With markers, slip a sheet of paper behind the page.",
+        "The answers show each puzzle solved and where its Star Egg was hiding."
+      ]
+    }
+  ],
+  "free": {
+    "href": "/printables/easter-egg-hunt-clues/",
+    "who": "Easter egg hunt clues",
+    "pick": "Eight puzzle cards for ages 5 to 9.",
+    "go": "Print it free"
+  },
+  "related": [
+    "kite-trail-mazes-jr",
+    "maze-quest"
+  ]
+}

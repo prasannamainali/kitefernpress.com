@@ -1,0 +1,63 @@
+{
+  "id": "kite-trail-christmas",
+  "slug": "kite-trail-christmas",
+  "seo_title": "Christmas Activity Book for Kids Ages 4-8",
+  "meta": "84 Christmas activities for kids ages 4 to 8: mazes, counting, dot-to-dot, tracing and tangled lights puzzles, with answers. Look inside Kite Trail Christmas.",
+  "inside": [
+    {
+      "page": 10,
+      "caption": "An early maze from Part 1",
+      "alt": "Simple maze titled Ready, Set, Sled! where a reindeer finds its sled"
+    },
+    {
+      "page": 20,
+      "caption": "A tracing page",
+      "alt": "Tracing page titled Sledding Hills with four dotted, bumpy lines to follow"
+    },
+    {
+      "page": 60,
+      "caption": "A round maze from Part 2",
+      "alt": "Round maze titled Twinkle Trail where an owl reaches the ornament in the middle"
+    }
+  ],
+  "body": [
+    {
+      "h2": "Two books in one"
+    },
+    {
+      "p": "Part 1 is for little helpers, ages 4 to 6. Part 2 is a step harder, for ages 6 to 8. That makes it a good pick for siblings, or for one child who'll grow into the second half."
+    },
+    {
+      "h2": "What there is to do"
+    },
+    {
+      "ul": [
+        "36 mazes, some shaped like trees, bells, stockings and mittens",
+        "16 scenes to count, then circle the picture there's most of",
+        "16 dot-to-dots, from 20 dots up to 50",
+        "8 tracing pages for early pencil practice",
+        "8 tangled lights puzzles: follow each string to see who gets which present"
+      ]
+    },
+    {
+      "h2": "Good to know"
+    },
+    {
+      "ul": [
+        "The pictures are line drawings, so they can all be colored in.",
+        "There's a star chart to fill and a Holiday Helper award at the end.",
+        "Answers for grown-up helpers are at the back."
+      ]
+    }
+  ],
+  "free": {
+    "href": "/puzzles/#play-maze",
+    "who": "A free maze",
+    "pick": "A new one every time, in three sizes.",
+    "go": "Play it free"
+  },
+  "related": [
+    "kite-trail-would-you-rather-christmas",
+    "the-countdown-chronicle"
+  ]
+}

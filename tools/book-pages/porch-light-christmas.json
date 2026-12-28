@@ -1,0 +1,65 @@
+{
+  "id": "porch-light-christmas",
+  "slug": "porch-light-christmas-word-search",
+  "seo_title": "Large Print Christmas Word Search for Seniors",
+  "meta": "100 large print Christmas and winter word searches with 12 memory prompts to fill in and full solutions. Look inside Porch Light Christmas Word Search.",
+  "inside": [
+    {
+      "page": 7,
+      "caption": "Puzzle 1, Trimming the Tree",
+      "alt": "Word search page titled Trimming the Tree, with a 15 by 15 letter grid and a word list to tick off"
+    },
+    {
+      "page": 28,
+      "caption": "Puzzle 22, The Electric Train",
+      "alt": "Word search page titled The Electric Train, with words such as locomotive, caboose and whistle"
+    },
+    {
+      "page": 108,
+      "caption": "One of the memory pages",
+      "alt": "Page titled My Christmas Memories with prompts such as The best gift I ever received was, and lines to write on"
+    }
+  ],
+  "body": [
+    {
+      "h2": "Christmas the way you remember it"
+    },
+    {
+      "p": "These puzzles keep to the small things that make a season: a tree lot on a cold night, a cookie tin, a sled at the top of the hill. Themes include:"
+    },
+    {
+      "ul": [
+        "Letters to the North Pole, The Store Windows and Visiting Santa",
+        "Christmas Cookies, Grandma's Recipe Box and Holiday Desserts",
+        "Snow Day!, The Sledding Hill and Skating on the Pond",
+        "Caroling Door to Door, The Christmas Pageant and Hanukkah Lights"
+      ]
+    },
+    {
+      "h2": "Pages worth keeping"
+    },
+    {
+      "p": "After the puzzles come memory pages with 12 prompts, such as \"My favorite ornament on the tree was...\" Fill them in alone, or read them aloud and let someone else hold the pen. They turn a puzzle book into something the family will want to hang on to."
+    },
+    {
+      "h2": "Good to know"
+    },
+    {
+      "ul": [
+        "Puzzles 1 to 50 read forward only. Puzzles 51 to 100 run in any direction.",
+        "Letters in the grid are about 20 point, and the word lists about 15 point.",
+        "The solutions are at the back, four to a page, so they're printed smaller than the puzzles."
+      ]
+    }
+  ],
+  "free": {
+    "href": "/puzzles/#play-word-search",
+    "who": "A free word search",
+    "pick": "Play one on your phone or computer.",
+    "go": "Play it free"
+  },
+  "related": [
+    "porch-light-christmas-logic-puzzles",
+    "porch-light-valentines-word-search"
+  ]
+}

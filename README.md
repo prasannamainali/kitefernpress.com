@@ -3,7 +3,8 @@
 The website for Kitefern Press. It's plain HTML and CSS with no build step and no framework. The only analytics is Cloudflare Web Analytics, which counts visits without cookies (see "See how many people visit" below), plus a small counter of Buy button taps per book (see "See which books people tap toward Amazon").
 
 ```
-index.html          the whole site (one page)
+index.html          the home page, with a card for every book
+books/              one page per book, built by tools/build_book_pages.py (see "Book pages" below)
 404.html            "page not found" page
 CNAME               tells GitHub Pages to serve the site at kitefernpress.com
 .nojekyll           tells GitHub Pages to serve files exactly as they are
@@ -182,6 +183,29 @@ the couples game books by Prasanna Mainali stay off this site.
 To do it by hand instead: save a 640 px wide cover as `.webp` in `assets/img/covers/`, copy an existing
 `<article class="book">…</article>` block, change the `id`, image, text and `data-collection`, update the
 `<span class="count">` numbers and the "N books" line, and update `<lastmod>` in `sitemap.xml`.
+
+---
+
+## Book pages (/books/)
+
+Each book has a page of its own, for example `https://kitefernpress.com/books/maze-quest/`. That's the link to use in
+pins, posts and emails about a book. The tap counter counts the Buy buttons there under the same book ids.
+
+The pages are built, so don't edit `books/.../index.html` by hand:
+
+- **Title, description, bullets, page count, Amazon link:** change the book's card in `index.html`.
+- **Longer text, picture captions, related books:** change `tools/book-pages/<book-id>.json`.
+- Then run `python3 tools/build_book_pages.py`. It rebuilds every page, puts a "Look inside" link in the book's card and
+  adds new pages to `sitemap.xml`. It needs only Python 3.
+
+To give a new book a page, add its card first, then `tools/book-pages/<book-id>.json` (copy another one), and save these in
+`assets/img/books/`, named after the `slug` in the JSON file:
+
+- `<slug>-1.webp`, `-2` and `-3`: three pages from inside the book, 700 px wide. Pick pages that give no answers away.
+- `<slug>-share.jpg`: 1200 × 630, the picture people see when the link is shared.
+
+Keep prices, ratings and "in stock" off these pages and out of their data for Google. Don't move the "Look inside" link
+into the card's `<h3>`: the tap counter reads the book titles from there.
 
 ---
 

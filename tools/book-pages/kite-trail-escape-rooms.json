@@ -1,0 +1,58 @@
+{
+  "id": "kite-trail-escape-rooms",
+  "slug": "kite-trail-escape-rooms",
+  "seo_title": "Escape Room Puzzle Book for Kids Ages 8-12",
+  "meta": "10 escape room adventures on paper for kids ages 8 to 12, with 40 puzzles, secret codes, hints and answers. Look inside Kite Trail Escape Rooms.",
+  "inside": [
+    {
+      "page": 7,
+      "caption": "Room 1, Captain Saltbeard's Ship",
+      "alt": "Story page for a pirate ship escape room with a drawing of a four-number padlock"
+    },
+    {
+      "page": 8,
+      "caption": "Lock 1: crack the code",
+      "alt": "Puzzle page with a number code message and an alphabet strip to work it out"
+    },
+    {
+      "page": 9,
+      "caption": "Lock 2: find the way",
+      "alt": "Maze page where letters along the right path spell the lock number"
+    }
+  ],
+  "body": [
+    {
+      "h2": "Ten rooms to get out of"
+    },
+    {
+      "p": "Besides the pirate ship there's a space station, a castle that's not so haunted, a candy factory, a jungle temple, a deep-sea lab, a wizard's library and a snowed-in polar base. Each opens with a short story about how you got locked in."
+    },
+    {
+      "h2": "Four puzzles, one lock"
+    },
+    {
+      "p": "Every room has four puzzles, and each gives one number for the lock. Kids meet number codes, Morse, pigpen and mirror writing along with mazes, riddles and logic. A codebreaker's page at the front introduces them all."
+    },
+    {
+      "h2": "Good to know"
+    },
+    {
+      "ul": [
+        "Kids can check their four numbers by adding them up, so they know they're right before they turn to the back.",
+        "Hints are printed upside down, and answers come after them.",
+        "It works alone, with a friend or as a family race.",
+        "There's an agent ID to fill in, a tracker and a certificate."
+      ]
+    }
+  ],
+  "free": {
+    "href": "/puzzles/#play-escape-room",
+    "who": "A free mini escape room",
+    "pick": "Crack a four-number lock online.",
+    "go": "Play it free"
+  },
+  "related": [
+    "maze-quest",
+    "kite-trail-would-you-rather-christmas"
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "grandmas-kitchen-table-stories",
+  "slug": "grandmas-kitchen-table-stories",
+  "seo_title": "Grandma's Memory Journal: Grandma's Kitchen Table Stories",
+  "meta": "A guided memory journal for Grandma: 150+ prompts, 8 recipe pages, a family tree and a letter to her grandchild. Look inside the book.",
+  "inside": [
+    {
+      "page": 9,
+      "caption": "A question page with room to write",
+      "alt": "Journal page asking What were your parents like, with ruled lines for the answer"
+    },
+    {
+      "page": 82,
+      "caption": "One of 8 recipe pages",
+      "alt": "Recipe page with space for ingredients, directions and the story behind the recipe"
+    },
+    {
+      "page": 92,
+      "caption": "From the chapter Being a Grandmother",
+      "alt": "Journal page asking What do you remember about the day you first met me, with ruled lines for the answer"
+    }
+  ],
+  "body": [
+    {
+      "h2": "Fourteen chapters, one life"
+    },
+    {
+      "p": "It starts with the day she was born and ends with what she'd like you to know. Along the way there are chapters on school days, love and marriage, work, and the world she has seen change around her."
+    },
+    {
+      "h2": "Her recipes, in her handwriting"
+    },
+    {
+      "p": "From Grandma's Kitchen has eight full recipe pages. Each one leaves a space for the story behind the dish, because the pie matters less than who used to ask for it."
+    },
+    {
+      "h2": "Written to a grandchild"
+    },
+    {
+      "ul": [
+        "A chapter on being a grandmother, with questions about the day she first met you",
+        "A family tree with room for grandparents, parents and children",
+        "A three-page letter to her grandchild"
+      ]
+    },
+    {
+      "h2": "Good to know"
+    },
+    {
+      "ul": [
+        "Questions are printed at about 14 point, with wide lines for writing.",
+        "There's room for photos on four pages, and blank lined pages at the end.",
+        "Nothing has to be filled in order. Grandma can skip a question and come back to it."
+      ]
+    }
+  ],
+  "free": {
+    "href": "/printables/questions-to-ask-grandparents/",
+    "who": "Questions for grandparents",
+    "pick": "50 good ones, with space to write.",
+    "go": "Print it free"
+  },
+  "related": [
+    "grandpas-front-porch-stories",
+    "moms-kitchen-table-stories"
+  ]
+}

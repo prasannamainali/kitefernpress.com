@@ -1,0 +1,58 @@
+{
+  "id": "the-lying-page",
+  "slug": "the-lying-page",
+  "seo_title": "Murder Mystery Puzzle Book for Adults: The Lying Page",
+  "meta": "One murder mystery told through 60 puzzles, where every answer is the next page you open. Two hints for each. Look inside The Lying Page.",
+  "inside": [
+    {
+      "page": 3,
+      "caption": "Don't read this in order",
+      "alt": "Instruction page with six steps explaining that each answer is the next page to open"
+    },
+    {
+      "page": 5,
+      "caption": "A warm-up to begin",
+      "alt": "Warm-up puzzle on a luggage-label style card from the inspector's case file"
+    },
+    {
+      "page": 6,
+      "caption": "The village on flood night",
+      "alt": "Map of the canal village of Teasel Lock with its lock gates, post office and schoolhouse"
+    }
+  ],
+  "body": [
+    {
+      "h2": "Your answer is the next page"
+    },
+    {
+      "p": "Every sheet has part of the story on the left and a piece of evidence on the right. Solve it and you get a number, and that's where the story goes on. A black band at the top of each sheet says which page it opens from, so a wrong turn never lasts long."
+    },
+    {
+      "h2": "Sixty puzzles, no two alike"
+    },
+    {
+      "p": "You'll work with maps, clocks, timetables, ciphers and torn tickets. Casebook pages give you somewhere to keep the six suspects, the times and your suspicions."
+    },
+    {
+      "h2": "Good to know"
+    },
+    {
+      "ul": [
+        "You need a pencil, an eraser and a ruler. Nothing has to be cut out, scanned or looked up online.",
+        "There are two hints for every puzzle, a gentle one and a stronger one, and the biggest secrets are kept apart from the rest.",
+        "This one is a murder mystery. For gentler cases, try Pocket Case Files.",
+        "It's printed on large pages, but it isn't a large print book."
+      ]
+    }
+  ],
+  "free": {
+    "href": "/printables/short-whodunits/",
+    "who": "Short whodunits",
+    "pick": "Three two-minute cases with answers.",
+    "go": "Print it free"
+  },
+  "related": [
+    "pocket-case-files",
+    "porch-light-cozy-case-files"
+  ]
+}

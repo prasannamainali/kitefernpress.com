@@ -1,0 +1,58 @@
+{
+  "id": "porch-light-christmas-logic-puzzles",
+  "slug": "porch-light-christmas-logic-puzzles",
+  "seo_title": "Large Print Christmas Logic Puzzles for Adults",
+  "meta": "45 cozy Christmas logic grid puzzles in large print, with two hints and a step-by-step solution for each. Look inside the book from Kitefern Press.",
+  "inside": [
+    {
+      "page": 12,
+      "caption": "Puzzle 1: the story and clues",
+      "alt": "Puzzle page titled The Untagged Gift with a short story and six numbered clues in large print"
+    },
+    {
+      "page": 13,
+      "caption": "The grid on the facing page",
+      "alt": "Empty logic grid for The Untagged Gift, with names, gifts and wrapping papers along the edges"
+    },
+    {
+      "page": 6,
+      "caption": "How to solve a logic grid",
+      "alt": "How-to page with a small worked example about three neighbors and their candy"
+    }
+  ],
+  "body": [
+    {
+      "h2": "Welcome to Bellwick Hollow"
+    },
+    {
+      "p": "It's a snowy town between a mill pond and a hillside of Christmas trees, and the worst thing anyone does there is borrow the church sleigh bells. In each puzzle you meet a few neighbors, read what happened and work out who did what. There's a map of the town and a cast list to help you keep everyone straight."
+    },
+    {
+      "h2": "New to logic grids?"
+    },
+    {
+      "p": "Two pages at the front walk through a small example from the first clue to the last, and another explains the kinds of clue you'll meet. The 15 easy puzzles come first, then 15 medium and 15 challenging ones."
+    },
+    {
+      "h2": "Good to know"
+    },
+    {
+      "ul": [
+        "The story and clues are in 16 point print, with the grid across from them so you never flip back and forth. Grid labels are a little smaller.",
+        "Every puzzle has one answer that you can reach without guessing.",
+        "There are two hints per puzzle, and solutions that explain each step.",
+        "A log at the back lets you check off each case."
+      ]
+    }
+  ],
+  "free": {
+    "href": "/puzzles/#play-logic-grid",
+    "who": "A free logic grid",
+    "pick": "See how the grid works before you buy.",
+    "go": "Play it free"
+  },
+  "related": [
+    "porch-light-cozy-case-files",
+    "porch-light-christmas"
+  ]
+}
