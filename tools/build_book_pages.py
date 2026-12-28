@@ -16,6 +16,8 @@ What it writes:
   2. A "Look inside ..." link in the book's card in index.html and in the copies of the
      cards under printables/.
   3. The page's address in sitemap.xml (new addresses only; it leaves the dates of others alone).
+  4. A version on every page's link to style.css (style.css?v=...), taken from the file's contents.
+     Browsers keep the old style sheet for up to 4 hours, so a new version makes them fetch the new one.
 
 The pictures are made separately (see "Book pages" in README.md):
   assets/img/books/<slug>-1.webp, -2, -3   three pages from inside the book, 700 px wide
@@ -24,6 +26,7 @@ The pictures are made separately (see "Book pages" in README.md):
 It needs only Python 3. Running it twice changes nothing.
 """
 import datetime
+import hashlib
 import html
 import json
 import re
@@ -339,6 +342,16 @@ def update_sitemap(slugs):
         path.write_text(xml[:at] + new + xml[at:])
 
 
+def stamp_styles():
+    """Put the style sheet's current version on every page's link to it."""
+    version = hashlib.sha256((ROOT / "assets" / "css" / "style.css").read_bytes()).hexdigest()[:8]
+    for path in sorted(ROOT.rglob("*.html")):
+        text = path.read_text(encoding="utf-8")
+        new = re.sub(r'(href="[^"]*assets/css/style\.css)(\?v=\w+)?"', rf'\g<1>?v={version}"', text)
+        if new != text:
+            path.write_text(new, encoding="utf-8")
+
+
 def main():
     index = ROOT / "index.html"
     cards = read_cards(index.read_text())
@@ -360,6 +373,7 @@ def main():
     for p in sorted((ROOT / "printables").glob("*/index.html")):
         link_cards(p, cards, data, "/")
     update_sitemap(done)
+    stamp_styles()
     print(f"Built {len(done)} book pages.")
 
 
