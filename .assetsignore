@@ -1,0 +1,16 @@
+# Files in this repository that are not part of the website, so Cloudflare doesn't publish them.
+# (Same rules as .gitignore.) Anything not listed here IS published.
+.git
+.github
+.gitignore
+.assetsignore
+.wrangler
+.claude
+.DS_Store
+.nojekyll
+CNAME
+README.md
+wrangler.jsonc
+tools
+workers
+node_modules

@@ -1,0 +1,8 @@
+# Used by Cloudflare only (GitHub Pages ignores this file).
+# Google Search Console must find its proof file at exactly this address, without a redirect.
+/google936d7885552b2f7a.html /google936d7885552b2f7a 200
+/index.html / 301
+# Addresses typed without the last slash: permanent redirects, as on GitHub Pages.
+/puzzles /puzzles/ 301
+/books/:book /books/:book/ 301
+/printables/:page /printables/:page/ 301
