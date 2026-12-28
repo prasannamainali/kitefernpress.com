@@ -54,7 +54,7 @@ assets/img/         favicon, app icon, logo, social-share image
 | Pocket Case Files (live) | `pocket-case-files` |
 | Porch Light Valentine's Word Search (live) | `porch-light-valentines-word-search` |
 | Porch Light Cozy Case Files (live) | `porch-light-cozy-case-files` |
-| The Lost Cat Trail (coming soon) | `the-lost-cat-trail` |
+| The Lost Cat Trail (live) | `the-lost-cat-trail` |
 | The Lying Page (live) | `the-lying-page` |
 
 Each book also has its own shareable link, for example `https://kitefernpress.com/#maze-quest`.
