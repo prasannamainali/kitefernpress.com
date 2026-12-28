@@ -198,6 +198,9 @@ The pages are built, so don't edit `books/.../index.html` by hand:
 - Then run `python3 tools/build_book_pages.py`. It rebuilds every page, puts a "Look inside" link in the book's card and
   adds new pages to `sitemap.xml`. It needs only Python 3.
 
+Run the same script after any change to `assets/css/style.css`. It puts a new version on every page's link to the file, so
+people who visited in the last few hours see the change at once instead of the old look.
+
 To give a new book a page, add its card first, then `tools/book-pages/<book-id>.json` (copy another one), and save these in
 `assets/img/books/`, named after the `slug` in the JSON file:
 
