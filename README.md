@@ -8,6 +8,7 @@ books/              one page per book, built by tools/build_book_pages.py (see "
 404.html            "page not found" page
 CNAME               tells GitHub Pages to serve the site at kitefernpress.com
 .nojekyll           tells GitHub Pages to serve files exactly as they are
+wrangler.jsonc, .assetsignore, _redirects, _headers  settings for hosting on Cloudflare (see "Hosting on Cloudflare" below)
 robots.txt, sitemap.xml
 google936d7885552b2f7a.html  proves to Google Search Console that this site is yours, keep it
 assets/css/style.css
@@ -121,6 +122,23 @@ Next:
 - Turn the proxy on only **after** HTTPS works on GitHub.
 - Set **SSL/TLS → Overview → Full (strict)**. Never use "Flexible", which causes an endless redirect loop.
 - GitHub's Pages settings may then show a DNS warning, and its certificate renewals can sometimes fail. If the site ever shows a certificate error, switch the records back to DNS only.
+
+---
+
+## Hosting on Cloudflare (prepared, not switched on)
+
+GitHub Pages still serves the site. These files let Cloudflare serve the same folder instead, and GitHub Pages ignores
+what they say:
+
+- `wrangler.jsonc` tells Cloudflare to publish this folder as it is, with `404.html` for unknown addresses.
+- `.assetsignore` lists what must not be published (tools, this README and so on). Everything else in the repo is
+  public, so add any new non-website file or folder there.
+- `_redirects` keeps the Search Console proof file at its exact address and sends addresses typed without the last
+  slash to the right page. A new top-level section needs a line there too.
+- `_headers` lets browsers reuse pictures and fonts for 4 hours. Pages, styles and scripts are checked on every visit.
+
+The domain is attached in the Cloudflare account, not in these files, so merging them changes nothing for visitors.
+To try it on your Mac: `npx wrangler dev`.
 
 ---
 

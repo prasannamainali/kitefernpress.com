@@ -1,0 +1,15 @@
+{
+  // Hosting on Cloudflare: Workers static assets, no code, just the files in this folder.
+  // .assetsignore lists what stays unpublished; _redirects and _headers hold the address and caching rules.
+  // The addresses (kitefernpress.com) are attached in the Cloudflare account and not listed here, so a
+  // merge can never move the domain. The Buy tap counter has its own config in workers/tap-counter/.
+  "name": "kitefernpress-site",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "assets": {
+    "directory": ".",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+}
