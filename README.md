@@ -17,7 +17,7 @@ puzzles/index.html  free puzzles page: playable puzzles at the top, picture puzz
 printables/         free printables, one page per topic, each with a PDF in assets/printables/ and pictures in
                     assets/img/printables/; the book cards on them are copies of the cards in index.html
 assets/fonts/       Fraunces + Source Sans 3, self-hosted (SIL Open Font License)
-assets/img/covers/  the 21 front covers (640 px WebP)
+assets/img/covers/  the 23 front covers (640 px WebP)
 assets/img/         favicon, app icon, logo, social-share image
 ```
 
@@ -54,6 +54,8 @@ assets/img/         favicon, app icon, logo, social-share image
 | Pocket Case Files (live) | `pocket-case-files` |
 | Porch Light Valentine's Word Search (live) | `porch-light-valentines-word-search` |
 | Porch Light Cozy Case Files (live) | `porch-light-cozy-case-files` |
+| The Lost Cat Trail (live) | `the-lost-cat-trail` |
+| The Lying Page (live) | `the-lying-page` |
 
 Each book also has its own shareable link, for example `https://kitefernpress.com/#maze-quest`.
 
@@ -171,7 +173,7 @@ When a new Kitefern Press book goes live on Amazon, add it with the script (it n
 
    It saves a 640 px WebP cover, adds the card with the affiliate link
    `https://www.amazon.com/dp/ASIN?tag=kitefernpress-20`, and updates the filter counts, the
-   "N paperbacks" line, `sitemap.xml` and the book table above.
+   "N books" line, `sitemap.xml` and the book table above.
 3. Preview it (see above), then commit on a branch and open a pull request.
 
 The script refuses books that are already on the page, and books whose author isn't Kitefern Press:
@@ -179,7 +181,7 @@ the couples game books by Prasanna Mainali stay off this site.
 
 To do it by hand instead: save a 640 px wide cover as `.webp` in `assets/img/covers/`, copy an existing
 `<article class="book">…</article>` block, change the `id`, image, text and `data-collection`, update the
-`<span class="count">` numbers and the "N paperbacks" line, and update `<lastmod>` in `sitemap.xml`.
+`<span class="count">` numbers and the "N books" line, and update `<lastmod>` in `sitemap.xml`.
 
 ---
 
